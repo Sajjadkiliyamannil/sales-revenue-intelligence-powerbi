@@ -1,0 +1,11 @@
+dimension,member,MAPE_%,WAPE_%,SeasonalNaive_MAPE_%
+Total,All,22.2,21.6,20.5
+category,Beauty,23.7,23.5,15.7
+category,Books & Stationery,21.0,21.9,25.8
+category,Clothing,18.2,18.3,13.5
+category,Electronics,22.5,21.8,22.8
+category,Home & Kitchen,16.5,16.8,17.4
+region,East,27.7,27.7,31.8
+region,North,27.6,26.3,32.0
+region,South,30.8,30.5,31.0
+region,West,33.0,34.3,33.0

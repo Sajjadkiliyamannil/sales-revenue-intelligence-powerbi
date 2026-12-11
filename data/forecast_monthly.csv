@@ -1,0 +1,1249 @@
+month_start,actual,metric,dimension,member,forecast,lower_80,upper_80,type,value
+2023-01-01,4956202.65,sales,Total,All,,,,Actual,4956202.65
+2023-02-01,4198555.75,sales,Total,All,,,,Actual,4198555.75
+2023-03-01,3523055.3,sales,Total,All,,,,Actual,3523055.3
+2023-04-01,3616623.65,sales,Total,All,,,,Actual,3616623.65
+2023-05-01,4621089.2,sales,Total,All,,,,Actual,4621089.2
+2023-06-01,5393519.45,sales,Total,All,,,,Actual,5393519.45
+2023-07-01,5704215.45,sales,Total,All,,,,Actual,5704215.45
+2023-08-01,5142226.8,sales,Total,All,,,,Actual,5142226.8
+2023-09-01,4697751.1,sales,Total,All,,,,Actual,4697751.1
+2023-10-01,9675662.55,sales,Total,All,,,,Actual,9675662.55
+2023-11-01,8810157.25,sales,Total,All,,,,Actual,8810157.25
+2023-12-01,5823009.6,sales,Total,All,,,,Actual,5823009.6
+2024-01-01,4630328.35,sales,Total,All,,,,Actual,4630328.35
+2024-02-01,3996290.75,sales,Total,All,,,,Actual,3996290.75
+2024-03-01,5563743.9,sales,Total,All,,,,Actual,5563743.9
+2024-04-01,4696810.3,sales,Total,All,,,,Actual,4696810.3
+2024-05-01,4921693.85,sales,Total,All,,,,Actual,4921693.85
+2024-06-01,4480704.1,sales,Total,All,,,,Actual,4480704.1
+2024-07-01,3930909.3,sales,Total,All,,,,Actual,3930909.3
+2024-08-01,5307956.3,sales,Total,All,,,,Actual,5307956.3
+2024-09-01,6174042.0,sales,Total,All,,,,Actual,6174042.0
+2024-10-01,7863197.1,sales,Total,All,,,,Actual,7863197.1
+2024-11-01,9999503.6,sales,Total,All,,,,Actual,9999503.6
+2024-12-01,7847392.1,sales,Total,All,,,,Actual,7847392.1
+2025-01-01,7336045.65,sales,Total,All,,,,Actual,7336045.65
+2025-02-01,6209194.8,sales,Total,All,,,,Actual,6209194.8
+2025-03-01,5502768.5,sales,Total,All,,,,Actual,5502768.5
+2025-04-01,6999908.7,sales,Total,All,,,,Actual,6999908.7
+2025-05-01,5616956.95,sales,Total,All,,,,Actual,5616956.95
+2025-06-01,5889462.0,sales,Total,All,,,,Actual,5889462.0
+2025-07-01,5998140.3,sales,Total,All,,,,Actual,5998140.3
+2025-08-01,7400533.25,sales,Total,All,,,,Actual,7400533.25
+2025-09-01,6552901.35,sales,Total,All,,,,Actual,6552901.35
+2025-10-01,9755574.25,sales,Total,All,,,,Actual,9755574.25
+2025-11-01,10636182.95,sales,Total,All,,,,Actual,10636182.95
+2025-12-01,8605507.65,sales,Total,All,,,,Actual,8605507.65
+2023-01-01,84665.85,sales,category,Beauty,,,,Actual,84665.85
+2023-02-01,70893.05,sales,category,Beauty,,,,Actual,70893.05
+2023-03-01,84193.25,sales,category,Beauty,,,,Actual,84193.25
+2023-04-01,74855.3,sales,category,Beauty,,,,Actual,74855.3
+2023-05-01,64779.6,sales,category,Beauty,,,,Actual,64779.6
+2023-06-01,88358.75,sales,category,Beauty,,,,Actual,88358.75
+2023-07-01,91813.85,sales,category,Beauty,,,,Actual,91813.85
+2023-08-01,121455.55,sales,category,Beauty,,,,Actual,121455.55
+2023-09-01,117356.1,sales,category,Beauty,,,,Actual,117356.1
+2023-10-01,143687.3,sales,category,Beauty,,,,Actual,143687.3
+2023-11-01,115861.1,sales,category,Beauty,,,,Actual,115861.1
+2023-12-01,139749.3,sales,category,Beauty,,,,Actual,139749.3
+2024-01-01,75866.6,sales,category,Beauty,,,,Actual,75866.6
+2024-02-01,73147.25,sales,category,Beauty,,,,Actual,73147.25
+2024-03-01,110638.6,sales,category,Beauty,,,,Actual,110638.6
+2024-04-01,91662.8,sales,category,Beauty,,,,Actual,91662.8
+2024-05-01,79251.5,sales,category,Beauty,,,,Actual,79251.5
+2024-06-01,90819.4,sales,category,Beauty,,,,Actual,90819.4
+2024-07-01,100536.55,sales,category,Beauty,,,,Actual,100536.55
+2024-08-01,92054.5,sales,category,Beauty,,,,Actual,92054.5
+2024-09-01,79006.35,sales,category,Beauty,,,,Actual,79006.35
+2024-10-01,186428.35,sales,category,Beauty,,,,Actual,186428.35
+2024-11-01,133058.55,sales,category,Beauty,,,,Actual,133058.55
+2024-12-01,137053.1,sales,category,Beauty,,,,Actual,137053.1
+2025-01-01,75443.05,sales,category,Beauty,,,,Actual,75443.05
+2025-02-01,88551.25,sales,category,Beauty,,,,Actual,88551.25
+2025-03-01,94974.5,sales,category,Beauty,,,,Actual,94974.5
+2025-04-01,123747.2,sales,category,Beauty,,,,Actual,123747.2
+2025-05-01,103078.45,sales,category,Beauty,,,,Actual,103078.45
+2025-06-01,111575.85,sales,category,Beauty,,,,Actual,111575.85
+2025-07-01,111958.05,sales,category,Beauty,,,,Actual,111958.05
+2025-08-01,78912.85,sales,category,Beauty,,,,Actual,78912.85
+2025-09-01,103286.5,sales,category,Beauty,,,,Actual,103286.5
+2025-10-01,178780.1,sales,category,Beauty,,,,Actual,178780.1
+2025-11-01,180871.1,sales,category,Beauty,,,,Actual,180871.1
+2025-12-01,130671.75,sales,category,Beauty,,,,Actual,130671.75
+2023-01-01,48011.6,sales,category,Books & Stationery,,,,Actual,48011.6
+2023-02-01,58416.25,sales,category,Books & Stationery,,,,Actual,58416.25
+2023-03-01,35655.5,sales,category,Books & Stationery,,,,Actual,35655.5
+2023-04-01,63763.2,sales,category,Books & Stationery,,,,Actual,63763.2
+2023-05-01,48668.9,sales,category,Books & Stationery,,,,Actual,48668.9
+2023-06-01,53130.0,sales,category,Books & Stationery,,,,Actual,53130.0
+2023-07-01,59363.5,sales,category,Books & Stationery,,,,Actual,59363.5
+2023-08-01,39814.9,sales,category,Books & Stationery,,,,Actual,39814.9
+2023-09-01,46026.5,sales,category,Books & Stationery,,,,Actual,46026.5
+2023-10-01,93826.1,sales,category,Books & Stationery,,,,Actual,93826.1
+2023-11-01,118681.85,sales,category,Books & Stationery,,,,Actual,118681.85
+2023-12-01,72058.15,sales,category,Books & Stationery,,,,Actual,72058.15
+2024-01-01,68530.8,sales,category,Books & Stationery,,,,Actual,68530.8
+2024-02-01,80180.65,sales,category,Books & Stationery,,,,Actual,80180.65
+2024-03-01,61741.549999999996,sales,category,Books & Stationery,,,,Actual,61741.549999999996
+2024-04-01,44045.5,sales,category,Books & Stationery,,,,Actual,44045.5
+2024-05-01,77491.2,sales,category,Books & Stationery,,,,Actual,77491.2
+2024-06-01,98356.15,sales,category,Books & Stationery,,,,Actual,98356.15
+2024-07-01,87423.8,sales,category,Books & Stationery,,,,Actual,87423.8
+2024-08-01,58272.4,sales,category,Books & Stationery,,,,Actual,58272.4
+2024-09-01,66127.65,sales,category,Books & Stationery,,,,Actual,66127.65
+2024-10-01,123930.45,sales,category,Books & Stationery,,,,Actual,123930.45
+2024-11-01,114687.4,sales,category,Books & Stationery,,,,Actual,114687.4
+2024-12-01,113304.95,sales,category,Books & Stationery,,,,Actual,113304.95
+2025-01-01,91665.85,sales,category,Books & Stationery,,,,Actual,91665.85
+2025-02-01,77496.85,sales,category,Books & Stationery,,,,Actual,77496.85
+2025-03-01,51106.35,sales,category,Books & Stationery,,,,Actual,51106.35
+2025-04-01,83588.95,sales,category,Books & Stationery,,,,Actual,83588.95
+2025-05-01,82357.25,sales,category,Books & Stationery,,,,Actual,82357.25
+2025-06-01,60563.75,sales,category,Books & Stationery,,,,Actual,60563.75
+2025-07-01,105684.6,sales,category,Books & Stationery,,,,Actual,105684.6
+2025-08-01,78706.25,sales,category,Books & Stationery,,,,Actual,78706.25
+2025-09-01,104179.1,sales,category,Books & Stationery,,,,Actual,104179.1
+2025-10-01,113922.05,sales,category,Books & Stationery,,,,Actual,113922.05
+2025-11-01,119636.55,sales,category,Books & Stationery,,,,Actual,119636.55
+2025-12-01,74555.2,sales,category,Books & Stationery,,,,Actual,74555.2
+2023-01-01,270107.45,sales,category,Clothing,,,,Actual,270107.45
+2023-02-01,281823.0,sales,category,Clothing,,,,Actual,281823.0
+2023-03-01,334402.6,sales,category,Clothing,,,,Actual,334402.6
+2023-04-01,336924.75,sales,category,Clothing,,,,Actual,336924.75
+2023-05-01,296133.15,sales,category,Clothing,,,,Actual,296133.15
+2023-06-01,352566.5,sales,category,Clothing,,,,Actual,352566.5
+2023-07-01,310026.35,sales,category,Clothing,,,,Actual,310026.35
+2023-08-01,450256.4,sales,category,Clothing,,,,Actual,450256.4
+2023-09-01,485455.65,sales,category,Clothing,,,,Actual,485455.65
+2023-10-01,609764.7,sales,category,Clothing,,,,Actual,609764.7
+2023-11-01,553864.75,sales,category,Clothing,,,,Actual,553864.75
+2023-12-01,565979.35,sales,category,Clothing,,,,Actual,565979.35
+2024-01-01,350896.85,sales,category,Clothing,,,,Actual,350896.85
+2024-02-01,407987.9,sales,category,Clothing,,,,Actual,407987.9
+2024-03-01,351053.85,sales,category,Clothing,,,,Actual,351053.85
+2024-04-01,393279.6,sales,category,Clothing,,,,Actual,393279.6
+2024-05-01,364089.35,sales,category,Clothing,,,,Actual,364089.35
+2024-06-01,323260.1,sales,category,Clothing,,,,Actual,323260.1
+2024-07-01,395632.15,sales,category,Clothing,,,,Actual,395632.15
+2024-08-01,405389.0,sales,category,Clothing,,,,Actual,405389.0
+2024-09-01,417162.1,sales,category,Clothing,,,,Actual,417162.1
+2024-10-01,670633.1,sales,category,Clothing,,,,Actual,670633.1
+2024-11-01,634117.5,sales,category,Clothing,,,,Actual,634117.5
+2024-12-01,654325.95,sales,category,Clothing,,,,Actual,654325.95
+2025-01-01,474584.7,sales,category,Clothing,,,,Actual,474584.7
+2025-02-01,439810.25,sales,category,Clothing,,,,Actual,439810.25
+2025-03-01,530395.45,sales,category,Clothing,,,,Actual,530395.45
+2025-04-01,449059.35,sales,category,Clothing,,,,Actual,449059.35
+2025-05-01,363269.0,sales,category,Clothing,,,,Actual,363269.0
+2025-06-01,371208.75,sales,category,Clothing,,,,Actual,371208.75
+2025-07-01,359097.45,sales,category,Clothing,,,,Actual,359097.45
+2025-08-01,545667.7,sales,category,Clothing,,,,Actual,545667.7
+2025-09-01,430904.25,sales,category,Clothing,,,,Actual,430904.25
+2025-10-01,744024.05,sales,category,Clothing,,,,Actual,744024.05
+2025-11-01,709912.25,sales,category,Clothing,,,,Actual,709912.25
+2025-12-01,722543.3,sales,category,Clothing,,,,Actual,722543.3
+2023-01-01,4308138.5,sales,category,Electronics,,,,Actual,4308138.5
+2023-02-01,3602188.05,sales,category,Electronics,,,,Actual,3602188.05
+2023-03-01,2761399.2,sales,category,Electronics,,,,Actual,2761399.2
+2023-04-01,2892715.1,sales,category,Electronics,,,,Actual,2892715.1
+2023-05-01,3952227.2,sales,category,Electronics,,,,Actual,3952227.2
+2023-06-01,4667131.45,sales,category,Electronics,,,,Actual,4667131.45
+2023-07-01,4904854.4,sales,category,Electronics,,,,Actual,4904854.4
+2023-08-01,4328801.15,sales,category,Electronics,,,,Actual,4328801.15
+2023-09-01,3802147.5,sales,category,Electronics,,,,Actual,3802147.5
+2023-10-01,8367056.05,sales,category,Electronics,,,,Actual,8367056.05
+2023-11-01,7597469.0,sales,category,Electronics,,,,Actual,7597469.0
+2023-12-01,4702133.3,sales,category,Electronics,,,,Actual,4702133.3
+2024-01-01,3777184.35,sales,category,Electronics,,,,Actual,3777184.35
+2024-02-01,3194977.45,sales,category,Electronics,,,,Actual,3194977.45
+2024-03-01,4735199.8,sales,category,Electronics,,,,Actual,4735199.8
+2024-04-01,3850981.5,sales,category,Electronics,,,,Actual,3850981.5
+2024-05-01,4159425.5500000003,sales,category,Electronics,,,,Actual,4159425.5500000003
+2024-06-01,3641312.25,sales,category,Electronics,,,,Actual,3641312.25
+2024-07-01,3100404.65,sales,category,Electronics,,,,Actual,3100404.65
+2024-08-01,4476359.3,sales,category,Electronics,,,,Actual,4476359.3
+2024-09-01,5256217.45,sales,category,Electronics,,,,Actual,5256217.45
+2024-10-01,6403353.45,sales,category,Electronics,,,,Actual,6403353.45
+2024-11-01,8601913.2,sales,category,Electronics,,,,Actual,8601913.2
+2024-12-01,6566133.8,sales,category,Electronics,,,,Actual,6566133.8
+2025-01-01,6378017.9,sales,category,Electronics,,,,Actual,6378017.9
+2025-02-01,5344817.65,sales,category,Electronics,,,,Actual,5344817.65
+2025-03-01,4386945.65,sales,category,Electronics,,,,Actual,4386945.65
+2025-04-01,6014814.6,sales,category,Electronics,,,,Actual,6014814.6
+2025-05-01,4752652.25,sales,category,Electronics,,,,Actual,4752652.25
+2025-06-01,4991022.25,sales,category,Electronics,,,,Actual,4991022.25
+2025-07-01,5030325.75,sales,category,Electronics,,,,Actual,5030325.75
+2025-08-01,6346134.15,sales,category,Electronics,,,,Actual,6346134.15
+2025-09-01,5611397.75,sales,category,Electronics,,,,Actual,5611397.75
+2025-10-01,8211439.95,sales,category,Electronics,,,,Actual,8211439.95
+2025-11-01,8981453.6,sales,category,Electronics,,,,Actual,8981453.6
+2025-12-01,7194981.0,sales,category,Electronics,,,,Actual,7194981.0
+2023-01-01,245279.25,sales,category,Home & Kitchen,,,,Actual,245279.25
+2023-02-01,185235.4,sales,category,Home & Kitchen,,,,Actual,185235.4
+2023-03-01,307404.75,sales,category,Home & Kitchen,,,,Actual,307404.75
+2023-04-01,248365.3,sales,category,Home & Kitchen,,,,Actual,248365.3
+2023-05-01,259280.35,sales,category,Home & Kitchen,,,,Actual,259280.35
+2023-06-01,232332.75,sales,category,Home & Kitchen,,,,Actual,232332.75
+2023-07-01,338157.35,sales,category,Home & Kitchen,,,,Actual,338157.35
+2023-08-01,201898.8,sales,category,Home & Kitchen,,,,Actual,201898.8
+2023-09-01,246765.35,sales,category,Home & Kitchen,,,,Actual,246765.35
+2023-10-01,461328.4,sales,category,Home & Kitchen,,,,Actual,461328.4
+2023-11-01,424280.55,sales,category,Home & Kitchen,,,,Actual,424280.55
+2023-12-01,343089.5,sales,category,Home & Kitchen,,,,Actual,343089.5
+2024-01-01,357849.75,sales,category,Home & Kitchen,,,,Actual,357849.75
+2024-02-01,239997.5,sales,category,Home & Kitchen,,,,Actual,239997.5
+2024-03-01,305110.1,sales,category,Home & Kitchen,,,,Actual,305110.1
+2024-04-01,316840.9,sales,category,Home & Kitchen,,,,Actual,316840.9
+2024-05-01,241436.25,sales,category,Home & Kitchen,,,,Actual,241436.25
+2024-06-01,326956.2,sales,category,Home & Kitchen,,,,Actual,326956.2
+2024-07-01,246912.15,sales,category,Home & Kitchen,,,,Actual,246912.15
+2024-08-01,275881.1,sales,category,Home & Kitchen,,,,Actual,275881.1
+2024-09-01,355528.45,sales,category,Home & Kitchen,,,,Actual,355528.45
+2024-10-01,478851.75,sales,category,Home & Kitchen,,,,Actual,478851.75
+2024-11-01,515726.95,sales,category,Home & Kitchen,,,,Actual,515726.95
+2024-12-01,376574.3,sales,category,Home & Kitchen,,,,Actual,376574.3
+2025-01-01,316334.15,sales,category,Home & Kitchen,,,,Actual,316334.15
+2025-02-01,258518.8,sales,category,Home & Kitchen,,,,Actual,258518.8
+2025-03-01,439346.55,sales,category,Home & Kitchen,,,,Actual,439346.55
+2025-04-01,328698.6,sales,category,Home & Kitchen,,,,Actual,328698.6
+2025-05-01,315600.0,sales,category,Home & Kitchen,,,,Actual,315600.0
+2025-06-01,355091.4,sales,category,Home & Kitchen,,,,Actual,355091.4
+2025-07-01,391074.45,sales,category,Home & Kitchen,,,,Actual,391074.45
+2025-08-01,351112.3,sales,category,Home & Kitchen,,,,Actual,351112.3
+2025-09-01,303133.75,sales,category,Home & Kitchen,,,,Actual,303133.75
+2025-10-01,507408.1,sales,category,Home & Kitchen,,,,Actual,507408.1
+2025-11-01,644309.45,sales,category,Home & Kitchen,,,,Actual,644309.45
+2025-12-01,482756.4,sales,category,Home & Kitchen,,,,Actual,482756.4
+2023-01-01,1203574.2,sales,region,East,,,,Actual,1203574.2
+2023-02-01,947786.35,sales,region,East,,,,Actual,947786.35
+2023-03-01,419739.45,sales,region,East,,,,Actual,419739.45
+2023-04-01,481143.35,sales,region,East,,,,Actual,481143.35
+2023-05-01,619690.95,sales,region,East,,,,Actual,619690.95
+2023-06-01,1052020.95,sales,region,East,,,,Actual,1052020.95
+2023-07-01,834701.35,sales,region,East,,,,Actual,834701.35
+2023-08-01,433592.1,sales,region,East,,,,Actual,433592.1
+2023-09-01,1082981.35,sales,region,East,,,,Actual,1082981.35
+2023-10-01,2059830.25,sales,region,East,,,,Actual,2059830.25
+2023-11-01,1554679.4,sales,region,East,,,,Actual,1554679.4
+2023-12-01,863964.5499999999,sales,region,East,,,,Actual,863964.5499999999
+2024-01-01,711181.95,sales,region,East,,,,Actual,711181.95
+2024-02-01,511016.9,sales,region,East,,,,Actual,511016.9
+2024-03-01,526266.35,sales,region,East,,,,Actual,526266.35
+2024-04-01,661662.25,sales,region,East,,,,Actual,661662.25
+2024-05-01,607604.25,sales,region,East,,,,Actual,607604.25
+2024-06-01,799151.2999999999,sales,region,East,,,,Actual,799151.2999999999
+2024-07-01,552213.9,sales,region,East,,,,Actual,552213.9
+2024-08-01,765883.25,sales,region,East,,,,Actual,765883.25
+2024-09-01,1318130.3,sales,region,East,,,,Actual,1318130.3
+2024-10-01,1169727.75,sales,region,East,,,,Actual,1169727.75
+2024-11-01,2133804.25,sales,region,East,,,,Actual,2133804.25
+2024-12-01,1571481.75,sales,region,East,,,,Actual,1571481.75
+2025-01-01,910430.2,sales,region,East,,,,Actual,910430.2
+2025-02-01,837377.1,sales,region,East,,,,Actual,837377.1
+2025-03-01,1293043.75,sales,region,East,,,,Actual,1293043.75
+2025-04-01,887113.35,sales,region,East,,,,Actual,887113.35
+2025-05-01,1400438.0,sales,region,East,,,,Actual,1400438.0
+2025-06-01,1033290.0,sales,region,East,,,,Actual,1033290.0
+2025-07-01,1286470.7,sales,region,East,,,,Actual,1286470.7
+2025-08-01,806934.3,sales,region,East,,,,Actual,806934.3
+2025-09-01,981732.4,sales,region,East,,,,Actual,981732.4
+2025-10-01,1446727.1,sales,region,East,,,,Actual,1446727.1
+2025-11-01,1916580.4,sales,region,East,,,,Actual,1916580.4
+2025-12-01,1205943.85,sales,region,East,,,,Actual,1205943.85
+2023-01-01,770153.9,sales,region,North,,,,Actual,770153.9
+2023-02-01,798469.9,sales,region,North,,,,Actual,798469.9
+2023-03-01,985875.15,sales,region,North,,,,Actual,985875.15
+2023-04-01,1217217.75,sales,region,North,,,,Actual,1217217.75
+2023-05-01,1675617.8,sales,region,North,,,,Actual,1675617.8
+2023-06-01,1468635.0,sales,region,North,,,,Actual,1468635.0
+2023-07-01,2020034.0,sales,region,North,,,,Actual,2020034.0
+2023-08-01,2146215.15,sales,region,North,,,,Actual,2146215.15
+2023-09-01,839012.35,sales,region,North,,,,Actual,839012.35
+2023-10-01,2699922.45,sales,region,North,,,,Actual,2699922.45
+2023-11-01,2020660.55,sales,region,North,,,,Actual,2020660.55
+2023-12-01,1704019.75,sales,region,North,,,,Actual,1704019.75
+2024-01-01,862614.85,sales,region,North,,,,Actual,862614.85
+2024-02-01,986291.45,sales,region,North,,,,Actual,986291.45
+2024-03-01,1689591.25,sales,region,North,,,,Actual,1689591.25
+2024-04-01,1384298.85,sales,region,North,,,,Actual,1384298.85
+2024-05-01,1815937.95,sales,region,North,,,,Actual,1815937.95
+2024-06-01,918451.55,sales,region,North,,,,Actual,918451.55
+2024-07-01,1009419.4,sales,region,North,,,,Actual,1009419.4
+2024-08-01,1125637.7,sales,region,North,,,,Actual,1125637.7
+2024-09-01,1135350.75,sales,region,North,,,,Actual,1135350.75
+2024-10-01,2196369.75,sales,region,North,,,,Actual,2196369.75
+2024-11-01,2886459.45,sales,region,North,,,,Actual,2886459.45
+2024-12-01,1552554.95,sales,region,North,,,,Actual,1552554.95
+2025-01-01,1648803.0999999999,sales,region,North,,,,Actual,1648803.0999999999
+2025-02-01,1545680.55,sales,region,North,,,,Actual,1545680.55
+2025-03-01,2036085.8,sales,region,North,,,,Actual,2036085.8
+2025-04-01,1889076.15,sales,region,North,,,,Actual,1889076.15
+2025-05-01,1198949.9,sales,region,North,,,,Actual,1198949.9
+2025-06-01,1462330.2,sales,region,North,,,,Actual,1462330.2
+2025-07-01,1340721.05,sales,region,North,,,,Actual,1340721.05
+2025-08-01,1951313.25,sales,region,North,,,,Actual,1951313.25
+2025-09-01,1544179.75,sales,region,North,,,,Actual,1544179.75
+2025-10-01,2776549.15,sales,region,North,,,,Actual,2776549.15
+2025-11-01,2462482.1,sales,region,North,,,,Actual,2462482.1
+2025-12-01,2413529.15,sales,region,North,,,,Actual,2413529.15
+2023-01-01,1572618.3,sales,region,South,,,,Actual,1572618.3
+2023-02-01,1440059.75,sales,region,South,,,,Actual,1440059.75
+2023-03-01,1084948.85,sales,region,South,,,,Actual,1084948.85
+2023-04-01,955584.05,sales,region,South,,,,Actual,955584.05
+2023-05-01,1520516.05,sales,region,South,,,,Actual,1520516.05
+2023-06-01,1660451.75,sales,region,South,,,,Actual,1660451.75
+2023-07-01,1841184.0,sales,region,South,,,,Actual,1841184.0
+2023-08-01,1534461.75,sales,region,South,,,,Actual,1534461.75
+2023-09-01,2036241.6,sales,region,South,,,,Actual,2036241.6
+2023-10-01,2308019.4,sales,region,South,,,,Actual,2308019.4
+2023-11-01,3076063.2,sales,region,South,,,,Actual,3076063.2
+2023-12-01,2003790.0,sales,region,South,,,,Actual,2003790.0
+2024-01-01,2051169.25,sales,region,South,,,,Actual,2051169.25
+2024-02-01,1157598.7,sales,region,South,,,,Actual,1157598.7
+2024-03-01,1604560.6,sales,region,South,,,,Actual,1604560.6
+2024-04-01,1434271.75,sales,region,South,,,,Actual,1434271.75
+2024-05-01,1393228.05,sales,region,South,,,,Actual,1393228.05
+2024-06-01,1209029.7,sales,region,South,,,,Actual,1209029.7
+2024-07-01,1096779.15,sales,region,South,,,,Actual,1096779.15
+2024-08-01,1214872.55,sales,region,South,,,,Actual,1214872.55
+2024-09-01,1785026.95,sales,region,South,,,,Actual,1785026.95
+2024-10-01,1968109.8,sales,region,South,,,,Actual,1968109.8
+2024-11-01,3074874.65,sales,region,South,,,,Actual,3074874.65
+2024-12-01,3262942.7,sales,region,South,,,,Actual,3262942.7
+2025-01-01,2345103.05,sales,region,South,,,,Actual,2345103.05
+2025-02-01,1612449.55,sales,region,South,,,,Actual,1612449.55
+2025-03-01,1141742.75,sales,region,South,,,,Actual,1141742.75
+2025-04-01,2612066.95,sales,region,South,,,,Actual,2612066.95
+2025-05-01,1735658.15,sales,region,South,,,,Actual,1735658.15
+2025-06-01,2099012.45,sales,region,South,,,,Actual,2099012.45
+2025-07-01,1593326.5999999999,sales,region,South,,,,Actual,1593326.5999999999
+2025-08-01,2559860.05,sales,region,South,,,,Actual,2559860.05
+2025-09-01,2584640.35,sales,region,South,,,,Actual,2584640.35
+2025-10-01,3577995.65,sales,region,South,,,,Actual,3577995.65
+2025-11-01,3201185.8,sales,region,South,,,,Actual,3201185.8
+2025-12-01,2720430.45,sales,region,South,,,,Actual,2720430.45
+2023-01-01,1409856.25,sales,region,West,,,,Actual,1409856.25
+2023-02-01,1012239.75,sales,region,West,,,,Actual,1012239.75
+2023-03-01,1032491.85,sales,region,West,,,,Actual,1032491.85
+2023-04-01,962678.5,sales,region,West,,,,Actual,962678.5
+2023-05-01,805264.4,sales,region,West,,,,Actual,805264.4
+2023-06-01,1212411.75,sales,region,West,,,,Actual,1212411.75
+2023-07-01,1008296.1,sales,region,West,,,,Actual,1008296.1
+2023-08-01,1027957.8,sales,region,West,,,,Actual,1027957.8
+2023-09-01,739515.8,sales,region,West,,,,Actual,739515.8
+2023-10-01,2607890.45,sales,region,West,,,,Actual,2607890.45
+2023-11-01,2158754.1,sales,region,West,,,,Actual,2158754.1
+2023-12-01,1251235.3,sales,region,West,,,,Actual,1251235.3
+2024-01-01,1005362.3,sales,region,West,,,,Actual,1005362.3
+2024-02-01,1341383.7,sales,region,West,,,,Actual,1341383.7
+2024-03-01,1743325.7,sales,region,West,,,,Actual,1743325.7
+2024-04-01,1216577.45,sales,region,West,,,,Actual,1216577.45
+2024-05-01,1104923.6,sales,region,West,,,,Actual,1104923.6
+2024-06-01,1554071.55,sales,region,West,,,,Actual,1554071.55
+2024-07-01,1272496.85,sales,region,West,,,,Actual,1272496.85
+2024-08-01,2201562.8,sales,region,West,,,,Actual,2201562.8
+2024-09-01,1935534.0,sales,region,West,,,,Actual,1935534.0
+2024-10-01,2528989.8,sales,region,West,,,,Actual,2528989.8
+2024-11-01,1904365.25,sales,region,West,,,,Actual,1904365.25
+2024-12-01,1460412.7,sales,region,West,,,,Actual,1460412.7
+2025-01-01,2431709.3,sales,region,West,,,,Actual,2431709.3
+2025-02-01,2213687.6,sales,region,West,,,,Actual,2213687.6
+2025-03-01,1031896.2,sales,region,West,,,,Actual,1031896.2
+2025-04-01,1611652.25,sales,region,West,,,,Actual,1611652.25
+2025-05-01,1281910.9,sales,region,West,,,,Actual,1281910.9
+2025-06-01,1294829.35,sales,region,West,,,,Actual,1294829.35
+2025-07-01,1777621.95,sales,region,West,,,,Actual,1777621.95
+2025-08-01,2082425.65,sales,region,West,,,,Actual,2082425.65
+2025-09-01,1442348.85,sales,region,West,,,,Actual,1442348.85
+2025-10-01,1954302.3499999999,sales,region,West,,,,Actual,1954302.3499999999
+2025-11-01,3055934.65,sales,region,West,,,,Actual,3055934.65
+2025-12-01,2265604.2,sales,region,West,,,,Actual,2265604.2
+2023-01-01,864902.4,sales,channel,Mobile App,,,,Actual,864902.4
+2023-02-01,1289831.6,sales,channel,Mobile App,,,,Actual,1289831.6
+2023-03-01,749041.8,sales,channel,Mobile App,,,,Actual,749041.8
+2023-04-01,1366876.8,sales,channel,Mobile App,,,,Actual,1366876.8
+2023-05-01,1342072.85,sales,channel,Mobile App,,,,Actual,1342072.85
+2023-06-01,879801.6,sales,channel,Mobile App,,,,Actual,879801.6
+2023-07-01,1920714.1500000001,sales,channel,Mobile App,,,,Actual,1920714.1500000001
+2023-08-01,1705303.35,sales,channel,Mobile App,,,,Actual,1705303.35
+2023-09-01,1145654.3,sales,channel,Mobile App,,,,Actual,1145654.3
+2023-10-01,2378546.9,sales,channel,Mobile App,,,,Actual,2378546.9
+2023-11-01,2320554.0,sales,channel,Mobile App,,,,Actual,2320554.0
+2023-12-01,1440592.5,sales,channel,Mobile App,,,,Actual,1440592.5
+2024-01-01,837057.0,sales,channel,Mobile App,,,,Actual,837057.0
+2024-02-01,1023343.9500000001,sales,channel,Mobile App,,,,Actual,1023343.9500000001
+2024-03-01,1538806.2,sales,channel,Mobile App,,,,Actual,1538806.2
+2024-04-01,1206413.2,sales,channel,Mobile App,,,,Actual,1206413.2
+2024-05-01,894415.1,sales,channel,Mobile App,,,,Actual,894415.1
+2024-06-01,1090160.8,sales,channel,Mobile App,,,,Actual,1090160.8
+2024-07-01,983123.25,sales,channel,Mobile App,,,,Actual,983123.25
+2024-08-01,1583653.2,sales,channel,Mobile App,,,,Actual,1583653.2
+2024-09-01,1672833.7,sales,channel,Mobile App,,,,Actual,1672833.7
+2024-10-01,1582976.1,sales,channel,Mobile App,,,,Actual,1582976.1
+2024-11-01,2429409.6,sales,channel,Mobile App,,,,Actual,2429409.6
+2024-12-01,1573945.15,sales,channel,Mobile App,,,,Actual,1573945.15
+2025-01-01,1535084.9,sales,channel,Mobile App,,,,Actual,1535084.9
+2025-02-01,1698260.85,sales,channel,Mobile App,,,,Actual,1698260.85
+2025-03-01,1114565.7,sales,channel,Mobile App,,,,Actual,1114565.7
+2025-04-01,1152690.85,sales,channel,Mobile App,,,,Actual,1152690.85
+2025-05-01,1089943.95,sales,channel,Mobile App,,,,Actual,1089943.95
+2025-06-01,1240344.15,sales,channel,Mobile App,,,,Actual,1240344.15
+2025-07-01,1600167.85,sales,channel,Mobile App,,,,Actual,1600167.85
+2025-08-01,1761164.75,sales,channel,Mobile App,,,,Actual,1761164.75
+2025-09-01,1427141.0,sales,channel,Mobile App,,,,Actual,1427141.0
+2025-10-01,1919578.9,sales,channel,Mobile App,,,,Actual,1919578.9
+2025-11-01,2997990.2,sales,channel,Mobile App,,,,Actual,2997990.2
+2025-12-01,2058702.85,sales,channel,Mobile App,,,,Actual,2058702.85
+2023-01-01,2979689.1,sales,channel,Online,,,,Actual,2979689.1
+2023-02-01,2113603.1,sales,channel,Online,,,,Actual,2113603.1
+2023-03-01,2021520.6,sales,channel,Online,,,,Actual,2021520.6
+2023-04-01,1338978.5,sales,channel,Online,,,,Actual,1338978.5
+2023-05-01,2139225.25,sales,channel,Online,,,,Actual,2139225.25
+2023-06-01,2585231.4,sales,channel,Online,,,,Actual,2585231.4
+2023-07-01,2681528.8,sales,channel,Online,,,,Actual,2681528.8
+2023-08-01,2223755.6,sales,channel,Online,,,,Actual,2223755.6
+2023-09-01,2092145.0,sales,channel,Online,,,,Actual,2092145.0
+2023-10-01,3757231.9,sales,channel,Online,,,,Actual,3757231.9
+2023-11-01,4141036.2,sales,channel,Online,,,,Actual,4141036.2
+2023-12-01,2709705.5,sales,channel,Online,,,,Actual,2709705.5
+2024-01-01,2005667.0,sales,channel,Online,,,,Actual,2005667.0
+2024-02-01,1875884.25,sales,channel,Online,,,,Actual,1875884.25
+2024-03-01,2086108.55,sales,channel,Online,,,,Actual,2086108.55
+2024-04-01,1910689.35,sales,channel,Online,,,,Actual,1910689.35
+2024-05-01,2670395.5,sales,channel,Online,,,,Actual,2670395.5
+2024-06-01,1640208.4,sales,channel,Online,,,,Actual,1640208.4
+2024-07-01,2156081.25,sales,channel,Online,,,,Actual,2156081.25
+2024-08-01,2315818.15,sales,channel,Online,,,,Actual,2315818.15
+2024-09-01,2678735.05,sales,channel,Online,,,,Actual,2678735.05
+2024-10-01,4248824.5,sales,channel,Online,,,,Actual,4248824.5
+2024-11-01,4339576.85,sales,channel,Online,,,,Actual,4339576.85
+2024-12-01,3483655.2,sales,channel,Online,,,,Actual,3483655.2
+2025-01-01,2899919.25,sales,channel,Online,,,,Actual,2899919.25
+2025-02-01,2755893.45,sales,channel,Online,,,,Actual,2755893.45
+2025-03-01,2687722.15,sales,channel,Online,,,,Actual,2687722.15
+2025-04-01,3166381.85,sales,channel,Online,,,,Actual,3166381.85
+2025-05-01,2881643.6,sales,channel,Online,,,,Actual,2881643.6
+2025-06-01,2882715.7,sales,channel,Online,,,,Actual,2882715.7
+2025-07-01,2882958.05,sales,channel,Online,,,,Actual,2882958.05
+2025-08-01,2737389.05,sales,channel,Online,,,,Actual,2737389.05
+2025-09-01,3239988.95,sales,channel,Online,,,,Actual,3239988.95
+2025-10-01,4934412.2,sales,channel,Online,,,,Actual,4934412.2
+2025-11-01,3637192.65,sales,channel,Online,,,,Actual,3637192.65
+2025-12-01,3211549.15,sales,channel,Online,,,,Actual,3211549.15
+2023-01-01,1111611.15,sales,channel,Store,,,,Actual,1111611.15
+2023-02-01,795121.05,sales,channel,Store,,,,Actual,795121.05
+2023-03-01,752492.9,sales,channel,Store,,,,Actual,752492.9
+2023-04-01,910768.35,sales,channel,Store,,,,Actual,910768.35
+2023-05-01,1139791.0999999999,sales,channel,Store,,,,Actual,1139791.0999999999
+2023-06-01,1928486.45,sales,channel,Store,,,,Actual,1928486.45
+2023-07-01,1101972.5,sales,channel,Store,,,,Actual,1101972.5
+2023-08-01,1213167.85,sales,channel,Store,,,,Actual,1213167.85
+2023-09-01,1459951.8,sales,channel,Store,,,,Actual,1459951.8
+2023-10-01,3539883.75,sales,channel,Store,,,,Actual,3539883.75
+2023-11-01,2348567.0500000003,sales,channel,Store,,,,Actual,2348567.0500000003
+2023-12-01,1672711.6,sales,channel,Store,,,,Actual,1672711.6
+2024-01-01,1787604.35,sales,channel,Store,,,,Actual,1787604.35
+2024-02-01,1097062.55,sales,channel,Store,,,,Actual,1097062.55
+2024-03-01,1938829.15,sales,channel,Store,,,,Actual,1938829.15
+2024-04-01,1579707.75,sales,channel,Store,,,,Actual,1579707.75
+2024-05-01,1356883.25,sales,channel,Store,,,,Actual,1356883.25
+2024-06-01,1750334.9,sales,channel,Store,,,,Actual,1750334.9
+2024-07-01,791704.8,sales,channel,Store,,,,Actual,791704.8
+2024-08-01,1408484.95,sales,channel,Store,,,,Actual,1408484.95
+2024-09-01,1822473.25,sales,channel,Store,,,,Actual,1822473.25
+2024-10-01,2031396.5,sales,channel,Store,,,,Actual,2031396.5
+2024-11-01,3230517.15,sales,channel,Store,,,,Actual,3230517.15
+2024-12-01,2789791.75,sales,channel,Store,,,,Actual,2789791.75
+2025-01-01,2901041.5,sales,channel,Store,,,,Actual,2901041.5
+2025-02-01,1755040.5,sales,channel,Store,,,,Actual,1755040.5
+2025-03-01,1700480.65,sales,channel,Store,,,,Actual,1700480.65
+2025-04-01,2680836.0,sales,channel,Store,,,,Actual,2680836.0
+2025-05-01,1645369.4,sales,channel,Store,,,,Actual,1645369.4
+2025-06-01,1766402.15,sales,channel,Store,,,,Actual,1766402.15
+2025-07-01,1515014.4,sales,channel,Store,,,,Actual,1515014.4
+2025-08-01,2901979.45,sales,channel,Store,,,,Actual,2901979.45
+2025-09-01,1885771.4,sales,channel,Store,,,,Actual,1885771.4
+2025-10-01,2901583.15,sales,channel,Store,,,,Actual,2901583.15
+2025-11-01,4001000.1,sales,channel,Store,,,,Actual,4001000.1
+2025-12-01,3335255.65,sales,channel,Store,,,,Actual,3335255.65
+2023-01-01,772346.13,profit,Total,All,,,,Actual,772346.13
+2023-02-01,673132.1,profit,Total,All,,,,Actual,673132.1
+2023-03-01,556728.5,profit,Total,All,,,,Actual,556728.5
+2023-04-01,607683.19,profit,Total,All,,,,Actual,607683.19
+2023-05-01,685372.85,profit,Total,All,,,,Actual,685372.85
+2023-06-01,892103.97,profit,Total,All,,,,Actual,892103.97
+2023-07-01,772741.11,profit,Total,All,,,,Actual,772741.11
+2023-08-01,847195.59,profit,Total,All,,,,Actual,847195.59
+2023-09-01,757443.43,profit,Total,All,,,,Actual,757443.43
+2023-10-01,1567419.35,profit,Total,All,,,,Actual,1567419.35
+2023-11-01,1464457.82,profit,Total,All,,,,Actual,1464457.82
+2023-12-01,905800.97,profit,Total,All,,,,Actual,905800.97
+2024-01-01,679316.14,profit,Total,All,,,,Actual,679316.14
+2024-02-01,654518.9,profit,Total,All,,,,Actual,654518.9
+2024-03-01,807520.63,profit,Total,All,,,,Actual,807520.63
+2024-04-01,781086.46,profit,Total,All,,,,Actual,781086.46
+2024-05-01,798843.09,profit,Total,All,,,,Actual,798843.09
+2024-06-01,724775.15,profit,Total,All,,,,Actual,724775.15
+2024-07-01,608465.18,profit,Total,All,,,,Actual,608465.18
+2024-08-01,721860.2,profit,Total,All,,,,Actual,721860.2
+2024-09-01,1056030.44,profit,Total,All,,,,Actual,1056030.44
+2024-10-01,1212113.29,profit,Total,All,,,,Actual,1212113.29
+2024-11-01,1557125.69,profit,Total,All,,,,Actual,1557125.69
+2024-12-01,1113625.9,profit,Total,All,,,,Actual,1113625.9
+2025-01-01,1203580.16,profit,Total,All,,,,Actual,1203580.16
+2025-02-01,862329.65,profit,Total,All,,,,Actual,862329.65
+2025-03-01,846241.77,profit,Total,All,,,,Actual,846241.77
+2025-04-01,1086434.89,profit,Total,All,,,,Actual,1086434.89
+2025-05-01,785559.2,profit,Total,All,,,,Actual,785559.2
+2025-06-01,918391.5,profit,Total,All,,,,Actual,918391.5
+2025-07-01,886155.39,profit,Total,All,,,,Actual,886155.39
+2025-08-01,1125041.27,profit,Total,All,,,,Actual,1125041.27
+2025-09-01,959164.37,profit,Total,All,,,,Actual,959164.37
+2025-10-01,1571753.6199999999,profit,Total,All,,,,Actual,1571753.6199999999
+2025-11-01,1511494.1300000001,profit,Total,All,,,,Actual,1511494.1300000001
+2025-12-01,1362291.55,profit,Total,All,,,,Actual,1362291.55
+2023-01-01,12494.63,profit,category,Beauty,,,,Actual,12494.63
+2023-02-01,9682.24,profit,category,Beauty,,,,Actual,9682.24
+2023-03-01,13487.1,profit,category,Beauty,,,,Actual,13487.1
+2023-04-01,11926.33,profit,category,Beauty,,,,Actual,11926.33
+2023-05-01,11198.18,profit,category,Beauty,,,,Actual,11198.18
+2023-06-01,15519.56,profit,category,Beauty,,,,Actual,15519.56
+2023-07-01,15535.96,profit,category,Beauty,,,,Actual,15535.96
+2023-08-01,17936.26,profit,category,Beauty,,,,Actual,17936.26
+2023-09-01,16364.01,profit,category,Beauty,,,,Actual,16364.01
+2023-10-01,23429.05,profit,category,Beauty,,,,Actual,23429.05
+2023-11-01,18953.45,profit,category,Beauty,,,,Actual,18953.45
+2023-12-01,22137.32,profit,category,Beauty,,,,Actual,22137.32
+2024-01-01,13044.66,profit,category,Beauty,,,,Actual,13044.66
+2024-02-01,11376.56,profit,category,Beauty,,,,Actual,11376.56
+2024-03-01,16940.12,profit,category,Beauty,,,,Actual,16940.12
+2024-04-01,12519.43,profit,category,Beauty,,,,Actual,12519.43
+2024-05-01,11832.03,profit,category,Beauty,,,,Actual,11832.03
+2024-06-01,14352.24,profit,category,Beauty,,,,Actual,14352.24
+2024-07-01,16119.98,profit,category,Beauty,,,,Actual,16119.98
+2024-08-01,13280.71,profit,category,Beauty,,,,Actual,13280.71
+2024-09-01,11813.67,profit,category,Beauty,,,,Actual,11813.67
+2024-10-01,28595.75,profit,category,Beauty,,,,Actual,28595.75
+2024-11-01,20677.2,profit,category,Beauty,,,,Actual,20677.2
+2024-12-01,24290.36,profit,category,Beauty,,,,Actual,24290.36
+2025-01-01,12224.35,profit,category,Beauty,,,,Actual,12224.35
+2025-02-01,14051.25,profit,category,Beauty,,,,Actual,14051.25
+2025-03-01,15584.460000000001,profit,category,Beauty,,,,Actual,15584.460000000001
+2025-04-01,19076.4,profit,category,Beauty,,,,Actual,19076.4
+2025-05-01,15941.1,profit,category,Beauty,,,,Actual,15941.1
+2025-06-01,17192.75,profit,category,Beauty,,,,Actual,17192.75
+2025-07-01,17182.46,profit,category,Beauty,,,,Actual,17182.46
+2025-08-01,11526.36,profit,category,Beauty,,,,Actual,11526.36
+2025-09-01,15524.82,profit,category,Beauty,,,,Actual,15524.82
+2025-10-01,26573.08,profit,category,Beauty,,,,Actual,26573.08
+2025-11-01,29637.55,profit,category,Beauty,,,,Actual,29637.55
+2025-12-01,18279.68,profit,category,Beauty,,,,Actual,18279.68
+2023-01-01,7719.66,profit,category,Books & Stationery,,,,Actual,7719.66
+2023-02-01,9214.64,profit,category,Books & Stationery,,,,Actual,9214.64
+2023-03-01,5996.14,profit,category,Books & Stationery,,,,Actual,5996.14
+2023-04-01,9532.64,profit,category,Books & Stationery,,,,Actual,9532.64
+2023-05-01,6745.02,profit,category,Books & Stationery,,,,Actual,6745.02
+2023-06-01,9298.359999999999,profit,category,Books & Stationery,,,,Actual,9298.359999999999
+2023-07-01,9888.98,profit,category,Books & Stationery,,,,Actual,9888.98
+2023-08-01,5669.2,profit,category,Books & Stationery,,,,Actual,5669.2
+2023-09-01,8019.64,profit,category,Books & Stationery,,,,Actual,8019.64
+2023-10-01,14419.67,profit,category,Books & Stationery,,,,Actual,14419.67
+2023-11-01,19939.079999999998,profit,category,Books & Stationery,,,,Actual,19939.079999999998
+2023-12-01,11844.33,profit,category,Books & Stationery,,,,Actual,11844.33
+2024-01-01,11319.57,profit,category,Books & Stationery,,,,Actual,11319.57
+2024-02-01,13355.86,profit,category,Books & Stationery,,,,Actual,13355.86
+2024-03-01,10342.06,profit,category,Books & Stationery,,,,Actual,10342.06
+2024-04-01,6725.04,profit,category,Books & Stationery,,,,Actual,6725.04
+2024-05-01,12358.93,profit,category,Books & Stationery,,,,Actual,12358.93
+2024-06-01,17425.59,profit,category,Books & Stationery,,,,Actual,17425.59
+2024-07-01,12458.960000000001,profit,category,Books & Stationery,,,,Actual,12458.960000000001
+2024-08-01,11942.15,profit,category,Books & Stationery,,,,Actual,11942.15
+2024-09-01,11660.65,profit,category,Books & Stationery,,,,Actual,11660.65
+2024-10-01,19602.04,profit,category,Books & Stationery,,,,Actual,19602.04
+2024-11-01,18144.81,profit,category,Books & Stationery,,,,Actual,18144.81
+2024-12-01,17988.26,profit,category,Books & Stationery,,,,Actual,17988.26
+2025-01-01,16952.3,profit,category,Books & Stationery,,,,Actual,16952.3
+2025-02-01,12799.0,profit,category,Books & Stationery,,,,Actual,12799.0
+2025-03-01,7591.8,profit,category,Books & Stationery,,,,Actual,7591.8
+2025-04-01,13541.47,profit,category,Books & Stationery,,,,Actual,13541.47
+2025-05-01,13493.76,profit,category,Books & Stationery,,,,Actual,13493.76
+2025-06-01,8801.94,profit,category,Books & Stationery,,,,Actual,8801.94
+2025-07-01,16597.44,profit,category,Books & Stationery,,,,Actual,16597.44
+2025-08-01,12293.13,profit,category,Books & Stationery,,,,Actual,12293.13
+2025-09-01,16902.84,profit,category,Books & Stationery,,,,Actual,16902.84
+2025-10-01,16910.56,profit,category,Books & Stationery,,,,Actual,16910.56
+2025-11-01,21623.49,profit,category,Books & Stationery,,,,Actual,21623.49
+2025-12-01,12101.42,profit,category,Books & Stationery,,,,Actual,12101.42
+2023-01-01,40240.78,profit,category,Clothing,,,,Actual,40240.78
+2023-02-01,42290.61,profit,category,Clothing,,,,Actual,42290.61
+2023-03-01,51183.78,profit,category,Clothing,,,,Actual,51183.78
+2023-04-01,51419.11,profit,category,Clothing,,,,Actual,51419.11
+2023-05-01,47555.44,profit,category,Clothing,,,,Actual,47555.44
+2023-06-01,54493.58,profit,category,Clothing,,,,Actual,54493.58
+2023-07-01,49704.29,profit,category,Clothing,,,,Actual,49704.29
+2023-08-01,71023.73,profit,category,Clothing,,,,Actual,71023.73
+2023-09-01,77922.23,profit,category,Clothing,,,,Actual,77922.23
+2023-10-01,100445.42,profit,category,Clothing,,,,Actual,100445.42
+2023-11-01,84365.13,profit,category,Clothing,,,,Actual,84365.13
+2023-12-01,86808.22,profit,category,Clothing,,,,Actual,86808.22
+2024-01-01,45711.05,profit,category,Clothing,,,,Actual,45711.05
+2024-02-01,61279.84,profit,category,Clothing,,,,Actual,61279.84
+2024-03-01,58715.54,profit,category,Clothing,,,,Actual,58715.54
+2024-04-01,66014.86,profit,category,Clothing,,,,Actual,66014.86
+2024-05-01,56512.57,profit,category,Clothing,,,,Actual,56512.57
+2024-06-01,51283.97,profit,category,Clothing,,,,Actual,51283.97
+2024-07-01,58775.6,profit,category,Clothing,,,,Actual,58775.6
+2024-08-01,54521.83,profit,category,Clothing,,,,Actual,54521.83
+2024-09-01,63680.66,profit,category,Clothing,,,,Actual,63680.66
+2024-10-01,99394.02,profit,category,Clothing,,,,Actual,99394.02
+2024-11-01,105382.9,profit,category,Clothing,,,,Actual,105382.9
+2024-12-01,113036.96,profit,category,Clothing,,,,Actual,113036.96
+2025-01-01,75025.16,profit,category,Clothing,,,,Actual,75025.16
+2025-02-01,61074.02,profit,category,Clothing,,,,Actual,61074.02
+2025-03-01,80827.2,profit,category,Clothing,,,,Actual,80827.2
+2025-04-01,69279.79,profit,category,Clothing,,,,Actual,69279.79
+2025-05-01,57337.33,profit,category,Clothing,,,,Actual,57337.33
+2025-06-01,48035.98,profit,category,Clothing,,,,Actual,48035.98
+2025-07-01,57601.11,profit,category,Clothing,,,,Actual,57601.11
+2025-08-01,84290.56,profit,category,Clothing,,,,Actual,84290.56
+2025-09-01,71823.08,profit,category,Clothing,,,,Actual,71823.08
+2025-10-01,112816.72,profit,category,Clothing,,,,Actual,112816.72
+2025-11-01,110641.74,profit,category,Clothing,,,,Actual,110641.74
+2025-12-01,110844.66,profit,category,Clothing,,,,Actual,110844.66
+2023-01-01,675556.65,profit,category,Electronics,,,,Actual,675556.65
+2023-02-01,586332.83,profit,category,Electronics,,,,Actual,586332.83
+2023-03-01,435708.96,profit,category,Electronics,,,,Actual,435708.96
+2023-04-01,493350.54,profit,category,Electronics,,,,Actual,493350.54
+2023-05-01,582876.1,profit,category,Electronics,,,,Actual,582876.1
+2023-06-01,771990.57,profit,category,Electronics,,,,Actual,771990.57
+2023-07-01,638546.09,profit,category,Electronics,,,,Actual,638546.09
+2023-08-01,714598.5800000001,profit,category,Electronics,,,,Actual,714598.5800000001
+2023-09-01,618665.52,profit,category,Electronics,,,,Actual,618665.52
+2023-10-01,1352723.55,profit,category,Electronics,,,,Actual,1352723.55
+2023-11-01,1269273.84,profit,category,Electronics,,,,Actual,1269273.84
+2023-12-01,730835.63,profit,category,Electronics,,,,Actual,730835.63
+2024-01-01,561889.4,profit,category,Electronics,,,,Actual,561889.4
+2024-02-01,535496.43,profit,category,Electronics,,,,Actual,535496.43
+2024-03-01,678005.07,profit,category,Electronics,,,,Actual,678005.07
+2024-04-01,648142.75,profit,category,Electronics,,,,Actual,648142.75
+2024-05-01,679634.08,profit,category,Electronics,,,,Actual,679634.08
+2024-06-01,589153.45,profit,category,Electronics,,,,Actual,589153.45
+2024-07-01,483117.75,profit,category,Electronics,,,,Actual,483117.75
+2024-08-01,601661.23,profit,category,Electronics,,,,Actual,601661.23
+2024-09-01,909574.28,profit,category,Electronics,,,,Actual,909574.28
+2024-10-01,986416.59,profit,category,Electronics,,,,Actual,986416.59
+2024-11-01,1334115.83,profit,category,Electronics,,,,Actual,1334115.83
+2024-12-01,900278.74,profit,category,Electronics,,,,Actual,900278.74
+2025-01-01,1056782.42,profit,category,Electronics,,,,Actual,1056782.42
+2025-02-01,733850.18,profit,category,Electronics,,,,Actual,733850.18
+2025-03-01,663518.74,profit,category,Electronics,,,,Actual,663518.74
+2025-04-01,932813.75,profit,category,Electronics,,,,Actual,932813.75
+2025-05-01,647916.43,profit,category,Electronics,,,,Actual,647916.43
+2025-06-01,784753.08,profit,category,Electronics,,,,Actual,784753.08
+2025-07-01,733444.03,profit,category,Electronics,,,,Actual,733444.03
+2025-08-01,955020.38,profit,category,Electronics,,,,Actual,955020.38
+2025-09-01,804632.59,profit,category,Electronics,,,,Actual,804632.59
+2025-10-01,1329605.06,profit,category,Electronics,,,,Actual,1329605.06
+2025-11-01,1256845.01,profit,category,Electronics,,,,Actual,1256845.01
+2025-12-01,1144517.81,profit,category,Electronics,,,,Actual,1144517.81
+2023-01-01,36334.41,profit,category,Home & Kitchen,,,,Actual,36334.41
+2023-02-01,25611.78,profit,category,Home & Kitchen,,,,Actual,25611.78
+2023-03-01,50352.52,profit,category,Home & Kitchen,,,,Actual,50352.52
+2023-04-01,41454.57,profit,category,Home & Kitchen,,,,Actual,41454.57
+2023-05-01,36998.11,profit,category,Home & Kitchen,,,,Actual,36998.11
+2023-06-01,40801.9,profit,category,Home & Kitchen,,,,Actual,40801.9
+2023-07-01,59065.79,profit,category,Home & Kitchen,,,,Actual,59065.79
+2023-08-01,37967.82,profit,category,Home & Kitchen,,,,Actual,37967.82
+2023-09-01,36472.03,profit,category,Home & Kitchen,,,,Actual,36472.03
+2023-10-01,76401.66,profit,category,Home & Kitchen,,,,Actual,76401.66
+2023-11-01,71926.32,profit,category,Home & Kitchen,,,,Actual,71926.32
+2023-12-01,54175.47,profit,category,Home & Kitchen,,,,Actual,54175.47
+2024-01-01,47351.46,profit,category,Home & Kitchen,,,,Actual,47351.46
+2024-02-01,33010.21,profit,category,Home & Kitchen,,,,Actual,33010.21
+2024-03-01,43517.84,profit,category,Home & Kitchen,,,,Actual,43517.84
+2024-04-01,47684.38,profit,category,Home & Kitchen,,,,Actual,47684.38
+2024-05-01,38505.48,profit,category,Home & Kitchen,,,,Actual,38505.48
+2024-06-01,52559.9,profit,category,Home & Kitchen,,,,Actual,52559.9
+2024-07-01,37992.89,profit,category,Home & Kitchen,,,,Actual,37992.89
+2024-08-01,40454.28,profit,category,Home & Kitchen,,,,Actual,40454.28
+2024-09-01,59301.18,profit,category,Home & Kitchen,,,,Actual,59301.18
+2024-10-01,78104.89,profit,category,Home & Kitchen,,,,Actual,78104.89
+2024-11-01,78804.95,profit,category,Home & Kitchen,,,,Actual,78804.95
+2024-12-01,58031.58,profit,category,Home & Kitchen,,,,Actual,58031.58
+2025-01-01,42595.93,profit,category,Home & Kitchen,,,,Actual,42595.93
+2025-02-01,40555.2,profit,category,Home & Kitchen,,,,Actual,40555.2
+2025-03-01,78719.57,profit,category,Home & Kitchen,,,,Actual,78719.57
+2025-04-01,51723.48,profit,category,Home & Kitchen,,,,Actual,51723.48
+2025-05-01,50870.58,profit,category,Home & Kitchen,,,,Actual,50870.58
+2025-06-01,59607.75,profit,category,Home & Kitchen,,,,Actual,59607.75
+2025-07-01,61330.35,profit,category,Home & Kitchen,,,,Actual,61330.35
+2025-08-01,61910.84,profit,category,Home & Kitchen,,,,Actual,61910.84
+2025-09-01,50281.04,profit,category,Home & Kitchen,,,,Actual,50281.04
+2025-10-01,85848.2,profit,category,Home & Kitchen,,,,Actual,85848.2
+2025-11-01,92746.34,profit,category,Home & Kitchen,,,,Actual,92746.34
+2025-12-01,76547.98,profit,category,Home & Kitchen,,,,Actual,76547.98
+2023-01-01,154073.94,profit,region,East,,,,Actual,154073.94
+2023-02-01,198826.9,profit,region,East,,,,Actual,198826.9
+2023-03-01,67782.92,profit,region,East,,,,Actual,67782.92
+2023-04-01,93387.39,profit,region,East,,,,Actual,93387.39
+2023-05-01,68931.04,profit,region,East,,,,Actual,68931.04
+2023-06-01,131736.97,profit,region,East,,,,Actual,131736.97
+2023-07-01,112732.90000000001,profit,region,East,,,,Actual,112732.90000000001
+2023-08-01,32394.19,profit,region,East,,,,Actual,32394.19
+2023-09-01,216656.46,profit,region,East,,,,Actual,216656.46
+2023-10-01,322296.08,profit,region,East,,,,Actual,322296.08
+2023-11-01,236439.03,profit,region,East,,,,Actual,236439.03
+2023-12-01,133943.51,profit,region,East,,,,Actual,133943.51
+2024-01-01,85636.4,profit,region,East,,,,Actual,85636.4
+2024-02-01,91302.73,profit,region,East,,,,Actual,91302.73
+2024-03-01,71284.38,profit,region,East,,,,Actual,71284.38
+2024-04-01,104110.02,profit,region,East,,,,Actual,104110.02
+2024-05-01,94190.55,profit,region,East,,,,Actual,94190.55
+2024-06-01,155876.32,profit,region,East,,,,Actual,155876.32
+2024-07-01,103096.0,profit,region,East,,,,Actual,103096.0
+2024-08-01,82570.16,profit,region,East,,,,Actual,82570.16
+2024-09-01,224440.68,profit,region,East,,,,Actual,224440.68
+2024-10-01,158777.8,profit,region,East,,,,Actual,158777.8
+2024-11-01,325460.8,profit,region,East,,,,Actual,325460.8
+2024-12-01,236312.09,profit,region,East,,,,Actual,236312.09
+2025-01-01,144334.66,profit,region,East,,,,Actual,144334.66
+2025-02-01,113985.41,profit,region,East,,,,Actual,113985.41
+2025-03-01,226133.09,profit,region,East,,,,Actual,226133.09
+2025-04-01,157281.23,profit,region,East,,,,Actual,157281.23
+2025-05-01,166587.17,profit,region,East,,,,Actual,166587.17
+2025-06-01,109949.22,profit,region,East,,,,Actual,109949.22
+2025-07-01,198120.42,profit,region,East,,,,Actual,198120.42
+2025-08-01,102255.89,profit,region,East,,,,Actual,102255.89
+2025-09-01,135496.92,profit,region,East,,,,Actual,135496.92
+2025-10-01,240978.32,profit,region,East,,,,Actual,240978.32
+2025-11-01,217865.71,profit,region,East,,,,Actual,217865.71
+2025-12-01,181293.26,profit,region,East,,,,Actual,181293.26
+2023-01-01,123686.43,profit,region,North,,,,Actual,123686.43
+2023-02-01,143330.2,profit,region,North,,,,Actual,143330.2
+2023-03-01,168486.63,profit,region,North,,,,Actual,168486.63
+2023-04-01,220715.46,profit,region,North,,,,Actual,220715.46
+2023-05-01,275763.78,profit,region,North,,,,Actual,275763.78
+2023-06-01,261006.32,profit,region,North,,,,Actual,261006.32
+2023-07-01,286179.97000000003,profit,region,North,,,,Actual,286179.97000000003
+2023-08-01,377260.95,profit,region,North,,,,Actual,377260.95
+2023-09-01,112459.05,profit,region,North,,,,Actual,112459.05
+2023-10-01,397862.51,profit,region,North,,,,Actual,397862.51
+2023-11-01,255847.3,profit,region,North,,,,Actual,255847.3
+2023-12-01,260234.06,profit,region,North,,,,Actual,260234.06
+2024-01-01,154303.63,profit,region,North,,,,Actual,154303.63
+2024-02-01,187271.62,profit,region,North,,,,Actual,187271.62
+2024-03-01,279312.72,profit,region,North,,,,Actual,279312.72
+2024-04-01,277365.9,profit,region,North,,,,Actual,277365.9
+2024-05-01,290617.65,profit,region,North,,,,Actual,290617.65
+2024-06-01,160047.44999999998,profit,region,North,,,,Actual,160047.44999999998
+2024-07-01,147314.2,profit,region,North,,,,Actual,147314.2
+2024-08-01,157068.67,profit,region,North,,,,Actual,157068.67
+2024-09-01,185141.79,profit,region,North,,,,Actual,185141.79
+2024-10-01,331298.83999999997,profit,region,North,,,,Actual,331298.83999999997
+2024-11-01,420218.7,profit,region,North,,,,Actual,420218.7
+2024-12-01,301871.42,profit,region,North,,,,Actual,301871.42
+2025-01-01,298389.79000000004,profit,region,North,,,,Actual,298389.79000000004
+2025-02-01,183498.21,profit,region,North,,,,Actual,183498.21
+2025-03-01,282530.12,profit,region,North,,,,Actual,282530.12
+2025-04-01,318448.83,profit,region,North,,,,Actual,318448.83
+2025-05-01,201421.84,profit,region,North,,,,Actual,201421.84
+2025-06-01,194717.09,profit,region,North,,,,Actual,194717.09
+2025-07-01,174408.84,profit,region,North,,,,Actual,174408.84
+2025-08-01,260815.32,profit,region,North,,,,Actual,260815.32
+2025-09-01,219301.32,profit,region,North,,,,Actual,219301.32
+2025-10-01,458928.60000000003,profit,region,North,,,,Actual,458928.60000000003
+2025-11-01,412780.39,profit,region,North,,,,Actual,412780.39
+2025-12-01,408198.82,profit,region,North,,,,Actual,408198.82
+2023-01-01,244814.52000000002,profit,region,South,,,,Actual,244814.52000000002
+2023-02-01,194399.98,profit,region,South,,,,Actual,194399.98
+2023-03-01,187094.97,profit,region,South,,,,Actual,187094.97
+2023-04-01,150018.88,profit,region,South,,,,Actual,150018.88
+2023-05-01,240814.6,profit,region,South,,,,Actual,240814.6
+2023-06-01,291865.19,profit,region,South,,,,Actual,291865.19
+2023-07-01,243728.46,profit,region,South,,,,Actual,243728.46
+2023-08-01,259591.73,profit,region,South,,,,Actual,259591.73
+2023-09-01,317970.71,profit,region,South,,,,Actual,317970.71
+2023-10-01,390641.93,profit,region,South,,,,Actual,390641.93
+2023-11-01,548355.9400000001,profit,region,South,,,,Actual,548355.9400000001
+2023-12-01,317915.98,profit,region,South,,,,Actual,317915.98
+2024-01-01,281066.04,profit,region,South,,,,Actual,281066.04
+2024-02-01,168266.6,profit,region,South,,,,Actual,168266.6
+2024-03-01,198916.87,profit,region,South,,,,Actual,198916.87
+2024-04-01,211170.1,profit,region,South,,,,Actual,211170.1
+2024-05-01,221934.48,profit,region,South,,,,Actual,221934.48
+2024-06-01,201035.87,profit,region,South,,,,Actual,201035.87
+2024-07-01,147901.95,profit,region,South,,,,Actual,147901.95
+2024-08-01,144783.02,profit,region,South,,,,Actual,144783.02
+2024-09-01,275961.12,profit,region,South,,,,Actual,275961.12
+2024-10-01,356406.72000000003,profit,region,South,,,,Actual,356406.72000000003
+2024-11-01,513794.38,profit,region,South,,,,Actual,513794.38
+2024-12-01,367427.2,profit,region,South,,,,Actual,367427.2
+2025-01-01,387967.54,profit,region,South,,,,Actual,387967.54
+2025-02-01,249934.05000000002,profit,region,South,,,,Actual,249934.05000000002
+2025-03-01,172398.12,profit,region,South,,,,Actual,172398.12
+2025-04-01,341582.89999999997,profit,region,South,,,,Actual,341582.89999999997
+2025-05-01,215384.58,profit,region,South,,,,Actual,215384.58
+2025-06-01,417610.15,profit,region,South,,,,Actual,417610.15
+2025-07-01,241083.5,profit,region,South,,,,Actual,241083.5
+2025-08-01,377373.62,profit,region,South,,,,Actual,377373.62
+2025-09-01,388542.9,profit,region,South,,,,Actual,388542.9
+2025-10-01,564513.43,profit,region,South,,,,Actual,564513.43
+2025-11-01,459466.7,profit,region,South,,,,Actual,459466.7
+2025-12-01,435877.06,profit,region,South,,,,Actual,435877.06
+2023-01-01,249771.24,profit,region,West,,,,Actual,249771.24
+2023-02-01,136575.02,profit,region,West,,,,Actual,136575.02
+2023-03-01,133363.98,profit,region,West,,,,Actual,133363.98
+2023-04-01,143561.46,profit,region,West,,,,Actual,143561.46
+2023-05-01,99863.43,profit,region,West,,,,Actual,99863.43
+2023-06-01,207495.49,profit,region,West,,,,Actual,207495.49
+2023-07-01,130099.78,profit,region,West,,,,Actual,130099.78
+2023-08-01,177948.72,profit,region,West,,,,Actual,177948.72
+2023-09-01,110357.21,profit,region,West,,,,Actual,110357.21
+2023-10-01,456618.83,profit,region,West,,,,Actual,456618.83
+2023-11-01,423815.55,profit,region,West,,,,Actual,423815.55
+2023-12-01,193707.42,profit,region,West,,,,Actual,193707.42
+2024-01-01,158310.07,profit,region,West,,,,Actual,158310.07
+2024-02-01,207677.95,profit,region,West,,,,Actual,207677.95
+2024-03-01,258006.66,profit,region,West,,,,Actual,258006.66
+2024-04-01,188440.44,profit,region,West,,,,Actual,188440.44
+2024-05-01,192100.41,profit,region,West,,,,Actual,192100.41
+2024-06-01,207815.51,profit,region,West,,,,Actual,207815.51
+2024-07-01,210153.03,profit,region,West,,,,Actual,210153.03
+2024-08-01,337438.35,profit,region,West,,,,Actual,337438.35
+2024-09-01,370486.85,profit,region,West,,,,Actual,370486.85
+2024-10-01,365629.93,profit,region,West,,,,Actual,365629.93
+2024-11-01,297651.81,profit,region,West,,,,Actual,297651.81
+2024-12-01,208015.19,profit,region,West,,,,Actual,208015.19
+2025-01-01,372888.17,profit,region,West,,,,Actual,372888.17
+2025-02-01,314911.98,profit,region,West,,,,Actual,314911.98
+2025-03-01,165180.44,profit,region,West,,,,Actual,165180.44
+2025-04-01,269121.93,profit,region,West,,,,Actual,269121.93
+2025-05-01,202165.61000000002,profit,region,West,,,,Actual,202165.61000000002
+2025-06-01,196115.04,profit,region,West,,,,Actual,196115.04
+2025-07-01,272542.63,profit,region,West,,,,Actual,272542.63
+2025-08-01,384596.44,profit,region,West,,,,Actual,384596.44
+2025-09-01,215823.23,profit,region,West,,,,Actual,215823.23
+2025-10-01,307333.27,profit,region,West,,,,Actual,307333.27
+2025-11-01,421381.33,profit,region,West,,,,Actual,421381.33
+2025-12-01,336922.41,profit,region,West,,,,Actual,336922.41
+2023-01-01,135156.19,profit,channel,Mobile App,,,,Actual,135156.19
+2023-02-01,223194.07,profit,channel,Mobile App,,,,Actual,223194.07
+2023-03-01,98061.27,profit,channel,Mobile App,,,,Actual,98061.27
+2023-04-01,176503.4,profit,channel,Mobile App,,,,Actual,176503.4
+2023-05-01,180881.58,profit,channel,Mobile App,,,,Actual,180881.58
+2023-06-01,133838.47,profit,channel,Mobile App,,,,Actual,133838.47
+2023-07-01,220933.02,profit,channel,Mobile App,,,,Actual,220933.02
+2023-08-01,281246.5,profit,channel,Mobile App,,,,Actual,281246.5
+2023-09-01,165114.29,profit,channel,Mobile App,,,,Actual,165114.29
+2023-10-01,381282.84,profit,channel,Mobile App,,,,Actual,381282.84
+2023-11-01,381174.8,profit,channel,Mobile App,,,,Actual,381174.8
+2023-12-01,212298.72999999998,profit,channel,Mobile App,,,,Actual,212298.72999999998
+2024-01-01,137489.75,profit,channel,Mobile App,,,,Actual,137489.75
+2024-02-01,175655.24,profit,channel,Mobile App,,,,Actual,175655.24
+2024-03-01,274239.0,profit,channel,Mobile App,,,,Actual,274239.0
+2024-04-01,204555.34,profit,channel,Mobile App,,,,Actual,204555.34
+2024-05-01,145339.76,profit,channel,Mobile App,,,,Actual,145339.76
+2024-06-01,154668.41,profit,channel,Mobile App,,,,Actual,154668.41
+2024-07-01,159444.58000000002,profit,channel,Mobile App,,,,Actual,159444.58000000002
+2024-08-01,200700.78,profit,channel,Mobile App,,,,Actual,200700.78
+2024-09-01,251380.11,profit,channel,Mobile App,,,,Actual,251380.11
+2024-10-01,256040.66999999998,profit,channel,Mobile App,,,,Actual,256040.66999999998
+2024-11-01,410242.64,profit,channel,Mobile App,,,,Actual,410242.64
+2024-12-01,208538.53,profit,channel,Mobile App,,,,Actual,208538.53
+2025-01-01,185739.14,profit,channel,Mobile App,,,,Actual,185739.14
+2025-02-01,246682.81,profit,channel,Mobile App,,,,Actual,246682.81
+2025-03-01,187251.83,profit,channel,Mobile App,,,,Actual,187251.83
+2025-04-01,172310.32,profit,channel,Mobile App,,,,Actual,172310.32
+2025-05-01,157385.4,profit,channel,Mobile App,,,,Actual,157385.4
+2025-06-01,192110.71,profit,channel,Mobile App,,,,Actual,192110.71
+2025-07-01,178560.33000000002,profit,channel,Mobile App,,,,Actual,178560.33000000002
+2025-08-01,310222.88,profit,channel,Mobile App,,,,Actual,310222.88
+2025-09-01,198870.49,profit,channel,Mobile App,,,,Actual,198870.49
+2025-10-01,328430.64,profit,channel,Mobile App,,,,Actual,328430.64
+2025-11-01,461741.38,profit,channel,Mobile App,,,,Actual,461741.38
+2025-12-01,328632.22000000003,profit,channel,Mobile App,,,,Actual,328632.22000000003
+2023-01-01,453012.6,profit,channel,Online,,,,Actual,453012.6
+2023-02-01,312431.31,profit,channel,Online,,,,Actual,312431.31
+2023-03-01,338046.03,profit,channel,Online,,,,Actual,338046.03
+2023-04-01,262774.52,profit,channel,Online,,,,Actual,262774.52
+2023-05-01,292898.56,profit,channel,Online,,,,Actual,292898.56
+2023-06-01,427831.79,profit,channel,Online,,,,Actual,427831.79
+2023-07-01,401835.82,profit,channel,Online,,,,Actual,401835.82
+2023-08-01,386269.89,profit,channel,Online,,,,Actual,386269.89
+2023-09-01,337412.35,profit,channel,Online,,,,Actual,337412.35
+2023-10-01,535376.13,profit,channel,Online,,,,Actual,535376.13
+2023-11-01,688740.51,profit,channel,Online,,,,Actual,688740.51
+2023-12-01,445580.69,profit,channel,Online,,,,Actual,445580.69
+2024-01-01,293748.66000000003,profit,channel,Online,,,,Actual,293748.66000000003
+2024-02-01,305828.88,profit,channel,Online,,,,Actual,305828.88
+2024-03-01,315812.71,profit,channel,Online,,,,Actual,315812.71
+2024-04-01,301020.37,profit,channel,Online,,,,Actual,301020.37
+2024-05-01,440914.8,profit,channel,Online,,,,Actual,440914.8
+2024-06-01,270681.52,profit,channel,Online,,,,Actual,270681.52
+2024-07-01,318155.96,profit,channel,Online,,,,Actual,318155.96
+2024-08-01,298289.54,profit,channel,Online,,,,Actual,298289.54
+2024-09-01,488527.94,profit,channel,Online,,,,Actual,488527.94
+2024-10-01,627945.3,profit,channel,Online,,,,Actual,627945.3
+2024-11-01,689676.56,profit,channel,Online,,,,Actual,689676.56
+2024-12-01,531341.24,profit,channel,Online,,,,Actual,531341.24
+2025-01-01,534719.6,profit,channel,Online,,,,Actual,534719.6
+2025-02-01,359538.04,profit,channel,Online,,,,Actual,359538.04
+2025-03-01,385139.71,profit,channel,Online,,,,Actual,385139.71
+2025-04-01,515151.55,profit,channel,Online,,,,Actual,515151.55
+2025-05-01,433865.12,profit,channel,Online,,,,Actual,433865.12
+2025-06-01,469107.89999999997,profit,channel,Online,,,,Actual,469107.89999999997
+2025-07-01,435291.1,profit,channel,Online,,,,Actual,435291.1
+2025-08-01,407726.12,profit,channel,Online,,,,Actual,407726.12
+2025-09-01,504740.13,profit,channel,Online,,,,Actual,504740.13
+2025-10-01,800388.25,profit,channel,Online,,,,Actual,800388.25
+2025-11-01,555104.45,profit,channel,Online,,,,Actual,555104.45
+2025-12-01,488990.73000000004,profit,channel,Online,,,,Actual,488990.73000000004
+2023-01-01,184177.34,profit,channel,Store,,,,Actual,184177.34
+2023-02-01,137506.72,profit,channel,Store,,,,Actual,137506.72
+2023-03-01,120621.2,profit,channel,Store,,,,Actual,120621.2
+2023-04-01,168405.27,profit,channel,Store,,,,Actual,168405.27
+2023-05-01,211592.71000000002,profit,channel,Store,,,,Actual,211592.71000000002
+2023-06-01,330433.71,profit,channel,Store,,,,Actual,330433.71
+2023-07-01,149972.27,profit,channel,Store,,,,Actual,149972.27
+2023-08-01,179679.2,profit,channel,Store,,,,Actual,179679.2
+2023-09-01,254916.79,profit,channel,Store,,,,Actual,254916.79
+2023-10-01,650760.38,profit,channel,Store,,,,Actual,650760.38
+2023-11-01,394542.51,profit,channel,Store,,,,Actual,394542.51
+2023-12-01,247921.55,profit,channel,Store,,,,Actual,247921.55
+2024-01-01,248077.72999999998,profit,channel,Store,,,,Actual,248077.72999999998
+2024-02-01,173034.78,profit,channel,Store,,,,Actual,173034.78
+2024-03-01,217468.92,profit,channel,Store,,,,Actual,217468.92
+2024-04-01,275510.75,profit,channel,Store,,,,Actual,275510.75
+2024-05-01,212588.53,profit,channel,Store,,,,Actual,212588.53
+2024-06-01,299425.22000000003,profit,channel,Store,,,,Actual,299425.22000000003
+2024-07-01,130864.64,profit,channel,Store,,,,Actual,130864.64
+2024-08-01,222869.88,profit,channel,Store,,,,Actual,222869.88
+2024-09-01,316122.39,profit,channel,Store,,,,Actual,316122.39
+2024-10-01,328127.32,profit,channel,Store,,,,Actual,328127.32
+2024-11-01,457206.49,profit,channel,Store,,,,Actual,457206.49
+2024-12-01,373746.13,profit,channel,Store,,,,Actual,373746.13
+2025-01-01,483121.42,profit,channel,Store,,,,Actual,483121.42
+2025-02-01,256108.8,profit,channel,Store,,,,Actual,256108.8
+2025-03-01,273850.23,profit,channel,Store,,,,Actual,273850.23
+2025-04-01,398973.02,profit,channel,Store,,,,Actual,398973.02
+2025-05-01,194308.68,profit,channel,Store,,,,Actual,194308.68
+2025-06-01,257172.88999999998,profit,channel,Store,,,,Actual,257172.88999999998
+2025-07-01,272303.96,profit,channel,Store,,,,Actual,272303.96
+2025-08-01,407092.27,profit,channel,Store,,,,Actual,407092.27
+2025-09-01,255553.75,profit,channel,Store,,,,Actual,255553.75
+2025-10-01,442934.73,profit,channel,Store,,,,Actual,442934.73
+2025-11-01,494648.3,profit,channel,Store,,,,Actual,494648.3
+2025-12-01,544668.6,profit,channel,Store,,,,Actual,544668.6
+2026-01-01,,sales,Total,All,7407083.988384063,5837211.268655433,8976956.708112694,Forecast,7407083.988384063
+2026-02-01,,sales,Total,All,6186047.028380956,4319143.220430996,8052950.836330915,Forecast,6186047.028380956
+2026-03-01,,sales,Total,All,5963585.07217623,3897516.3820983283,8029653.762254132,Forecast,5963585.07217623
+2026-04-01,,sales,Total,All,6617013.024487168,4396877.7330474015,8837148.315926934,Forecast,6617013.024487168
+2026-05-01,,sales,Total,All,5896875.523308693,3549368.265190044,8244382.781427342,Forecast,5896875.523308693
+2026-06-01,,sales,Total,All,6094640.693296406,3637657.106971414,8551624.2796214,Forecast,6094640.693296406
+2026-07-01,,sales,Total,All,6066770.410277342,3513252.2395179956,8620288.581036689,Forecast,6066770.410277342
+2026-08-01,,sales,Total,All,7247883.771317925,4607683.086469117,9888084.456166733,Forecast,7247883.771317925
+2026-09-01,,sales,Total,All,6835859.040870028,4116759.728883704,9554958.352856351,Forecast,6835859.040870028
+2026-10-01,,sales,Total,All,10309496.011189837,7517823.677314609,13101168.345065065,Forecast,10309496.011189837
+2026-11-01,,sales,Total,All,11382042.380064111,8523052.527504168,14241032.232624054,Forecast,11382042.380064111
+2026-12-01,,sales,Total,All,8877074.257127395,5955211.894824812,11798936.619429978,Forecast,8877074.257127395
+2026-01-01,,sales,category,Beauty,81265.03445786143,54329.24049383169,108200.82842189117,Forecast,81265.03445786143
+2026-02-01,,sales,category,Beauty,95424.92359108498,63392.685760813474,127457.16142135649,Forecast,95424.92359108498
+2026-03-01,,sales,category,Beauty,103201.31668402044,67751.8182297183,138650.8151383226,Forecast,103201.31668402044
+2026-04-01,,sales,category,Beauty,133998.74912979783,95905.78399257961,172091.71426701604,Forecast,133998.74912979783
+2026-05-01,,sales,category,Beauty,111641.57005324673,71363.16337790896,151919.9767285845,Forecast,111641.57005324673
+2026-06-01,,sales,category,Beauty,120835.24833693617,78678.4525518021,162992.04412207025,Forecast,120835.24833693617
+2026-07-01,,sales,category,Beauty,121317.32995470337,77504.1988220919,165130.46108731482,Forecast,121317.32995470337
+2026-08-01,,sales,category,Beauty,85919.92397005246,40619.49879732196,131220.34914278297,Forecast,85919.92397005246
+2026-09-01,,sales,category,Beauty,111838.14246235845,65183.978774451854,158492.30615026504,Forecast,111838.14246235845
+2026-10-01,,sales,category,Beauty,194292.31407306844,146392.94627378366,242191.68187235322,Forecast,194292.31407306844
+2026-11-01,,sales,category,Beauty,195445.07405265787,146390.67579091966,244499.4723143961,Forecast,195445.07405265787
+2026-12-01,,sales,category,Beauty,141686.50335850668,91553.34186510852,191819.66485190485,Forecast,141686.50335850668
+2026-01-01,,sales,category,Books & Stationery,78569.07063107785,52662.81971248283,104475.32154967287,Forecast,78569.07063107785
+2026-02-01,,sales,category,Books & Stationery,81213.65513321506,50405.75721777608,112021.55304865402,Forecast,81213.65513321506
+2026-03-01,,sales,category,Books & Stationery,54044.580065102164,19950.036458112627,88139.1236720917,Forecast,54044.580065102164
+2026-04-01,,sales,category,Books & Stationery,76280.06277876053,39643.091379443,112917.03417807806,Forecast,76280.06277876053
+2026-05-01,,sales,category,Books & Stationery,76187.99174789607,37449.11101076389,114926.87248502826,Forecast,76187.99174789607
+2026-06-01,,sales,category,Books & Stationery,75143.16023455608,34597.68639435359,115688.63407475858,Forecast,75143.16023455608
+2026-07-01,,sales,category,Books & Stationery,92390.40126438919,50251.9007187408,134528.90181003758,Forecast,92390.40126438919
+2026-08-01,,sales,category,Books & Stationery,64530.638838932864,20961.691778713262,108099.58589915247,Forecast,64530.638838932864
+2026-09-01,,sales,category,Books & Stationery,78823.96209186173,33953.01926722726,123694.90491649619,Forecast,78823.96209186173
+2026-10-01,,sales,category,Books & Stationery,120783.73891239529,74715.18631255583,166852.29151223475,Forecast,120783.73891239529
+2026-11-01,,sales,category,Books & Stationery,133091.25555039488,85911.8201965925,180270.69090419728,Forecast,133091.25555039488
+2026-12-01,,sales,category,Books & Stationery,92101.57784080446,43884.61186887895,140318.54381272997,Forecast,92101.57784080446
+2026-01-01,,sales,category,Clothing,523839.6423167033,443570.7323329722,604108.5523004343,Forecast,523839.6423167033
+2026-02-01,,sales,category,Clothing,492321.10820762755,396864.7493414616,587777.4670737935,Forecast,492321.10820762755
+2026-03-01,,sales,category,Clothing,574827.6848190672,469187.8583414559,680467.5112966786,Forecast,574827.6848190672
+2026-04-01,,sales,category,Clothing,492553.01492389524,379035.6337879976,606070.3960597928,Forecast,492553.01492389524
+2026-05-01,,sales,category,Clothing,401228.3518384887,281198.3351243606,521258.36855261686,Forecast,401228.3518384887
+2026-06-01,,sales,category,Clothing,404125.9428177363,278498.30954290804,529753.5760925645,Forecast,404125.9428177363
+2026-07-01,,sales,category,Clothing,397784.0910591819,267220.56344661553,528347.6186717483,Forecast,397784.0910591819
+2026-08-01,,sales,category,Clothing,582883.1589149389,447887.4815916538,717878.8362382241,Forecast,582883.1589149389
+2026-09-01,,sales,category,Clothing,469263.67075680924,330233.8403968143,608293.5011168042,Forecast,469263.67075680924
+2026-10-01,,sales,category,Clothing,801810.5032910621,659069.9534007254,944551.0531813988,Forecast,801810.5032910621
+2026-11-01,,sales,category,Clothing,762268.2466268755,616085.6954967405,908450.7977570104,Forecast,762268.2466268755
+2026-12-01,,sales,category,Clothing,774923.2206185668,625525.9452871885,924320.4959499452,Forecast,774923.2206185668
+2026-01-01,,sales,category,Electronics,6221722.313334358,4677387.788655644,7766056.838013072,Forecast,6221722.313334358
+2026-02-01,,sales,category,Electronics,5103388.564200499,3266854.959508227,6939922.168892771,Forecast,5103388.564200499
+2026-03-01,,sales,category,Electronics,4696983.753503049,2664525.2182680536,6729442.288738044,Forecast,4696983.753503049
+2026-04-01,,sales,category,Electronics,5318495.200422277,3134476.3707806324,7502514.030063922,Forecast,5318495.200422277
+2026-05-01,,sales,category,Electronics,4826949.739980921,2517630.9907047534,7136268.489257089,Forecast,4826949.739980921
+2026-06-01,,sales,category,Electronics,4979012.181441676,2561998.0303922114,7396026.332491141,Forecast,4979012.181441676
+2026-07-01,,sales,category,Electronics,4901704.81251358,2389726.4712504926,7413683.153776666,Forecast,4901704.81251358
+2026-08-01,,sales,category,Electronics,5928044.042282837,3330793.310773078,8525294.773792597,Forecast,5928044.042282837
+2026-09-01,,sales,category,Electronics,5567942.140762821,2893076.2801365564,8242808.001389085,Forecast,5567942.140762821
+2026-10-01,,sales,category,Electronics,8392864.60774214,5646606.320293737,11139122.895190544,Forecast,8392864.60774214
+2026-11-01,,sales,category,Electronics,9362246.025430731,6549765.319493216,12174726.731368247,Forecast,9362246.025430731
+2026-12-01,,sales,category,Electronics,7067480.662920507,4193150.237430222,9941811.088410791,Forecast,7067480.662920507
+2026-01-01,,sales,category,Home & Kitchen,385173.8117186544,312721.20949234057,457626.41394496826,Forecast,385173.8117186544
+2026-02-01,,sales,category,Home & Kitchen,291235.5085088432,205074.35844084877,377396.6585768376,Forecast,291235.5085088432
+2026-03-01,,sales,category,Home & Kitchen,459273.9005514515,363920.9135906159,554626.8875122871,Forecast,459273.9005514515
+2026-04-01,,sales,category,Home & Kitchen,381432.3932769307,278968.94057925453,483895.8459746069,Forecast,381432.3932769307
+2026-05-01,,sales,category,Home & Kitchen,358000.7192820339,249658.80884660958,466342.6297174583,Forecast,358000.7192820339
+2026-06-01,,sales,category,Home & Kitchen,389170.0965707727,275775.64604018535,502564.54710136005,Forecast,389170.0965707727
+2026-07-01,,sales,category,Home & Kitchen,436710.7261716539,318861.0215563189,554560.4307869888,Forecast,436710.7261716539
+2026-08-01,,sales,category,Home & Kitchen,354836.35634644504,232986.08937062375,476686.6233222663,Forecast,354836.35634644504
+2026-09-01,,sales,category,Home & Kitchen,381514.8906661254,256023.30246957182,507006.478862679,Forecast,381514.8906661254
+2026-10-01,,sales,category,Home & Kitchen,629496.9584258477,500655.98768305354,758337.9291686419,Forecast,629496.9584258477
+2026-11-01,,sales,category,Home & Kitchen,683453.4426847887,551505.6408321648,815401.2445374127,Forecast,683453.4426847887
+2026-12-01,,sales,category,Home & Kitchen,522756.0008055271,387906.5134327285,657605.4881783257,Forecast,522756.0008055271
+2026-01-01,,sales,region,East,972406.9326504115,443168.0527481984,1501645.8125526246,Forecast,972406.9326504115
+2026-02-01,,sales,region,East,821577.3118963237,192202.67038054124,1450951.9534121063,Forecast,821577.3118963237
+2026-03-01,,sales,region,East,953268.7365415412,256751.20005815336,1649786.273024929,Forecast,953268.7365415412
+2026-04-01,,sales,region,East,772515.9765532108,24059.174860355328,1520972.778246066,Forecast,772515.9765532108
+2026-05-01,,sales,region,East,1061516.6002556533,270119.886218995,1852913.3142923117,Forecast,1061516.6002556533
+2026-06-01,,sales,region,East,1007298.5416011942,178994.93149098207,1835602.1517114062,Forecast,1007298.5416011942
+2026-07-01,,sales,region,East,1025689.3430563756,164841.78546824644,1886536.900644505,Forecast,1025689.3430563756
+2026-08-01,,sales,region,East,732132.2835587547,0.0,1622202.4374040791,Forecast,732132.2835587547
+2026-09-01,,sales,region,East,1115997.642154208,199329.01282273163,2032666.2714856842,Forecast,1115997.642154208
+2026-10-01,,sales,region,East,1546787.4360141845,605652.8328920166,2487922.0391363525,Forecast,1546787.4360141845
+2026-11-01,,sales,region,East,1942912.9752559804,979084.1449275119,2906741.805584449,Forecast,1942912.9752559804
+2026-12-01,,sales,region,East,1254113.354847526,269088.80832202185,2239137.90137303,Forecast,1254113.354847526
+2026-01-01,,sales,region,North,1513759.832382745,827749.3662367882,2199770.298528702,Forecast,1513759.832382745
+2026-02-01,,sales,region,North,1493299.8787013309,677491.3513942256,2309108.4060084363,Forecast,1493299.8787013309
+2026-03-01,,sales,region,North,2073924.514406403,1171083.9672982837,2976765.0615145224,Forecast,2073924.514406403
+2026-04-01,,sales,region,North,1938966.90009911,968801.5949456088,2909132.2052526115,Forecast,1938966.90009911
+2026-05-01,,sales,region,North,1717851.48148654,692026.5670301821,2743676.395942898,Forecast,1717851.48148654
+2026-06-01,,sales,region,North,1586872.1577521183,513207.7554181933,2660536.5600860436,Forecast,1586872.1577521183
+2026-07-01,,sales,region,North,1668367.9841984746,552519.4388860888,2784216.5295108603,Forecast,1668367.9841984746
+2026-08-01,,sales,region,North,2155619.79592118,1001892.3123038502,3309347.2795385094,Forecast,2155619.79592118
+2026-09-01,,sales,region,North,1589156.4416314366,400951.45974263013,2777361.423520243,Forecast,1589156.4416314366
+2026-10-01,,sales,region,North,3198247.5541238924,1978329.2671053337,4418165.841142451,Forecast,3198247.5541238924
+2026-11-01,,sales,region,North,3064592.617339599,1815257.600039446,4313927.634639752,Forecast,3064592.617339599
+2026-12-01,,sales,region,North,2530017.7078897506,1253208.3615091029,3806827.0542703983,Forecast,2530017.7078897506
+2026-01-01,,sales,region,South,2211979.819947152,1462573.7357874273,2961385.904106877,Forecast,2211979.819947152
+2026-02-01,,sales,region,South,1746592.7218083914,855393.6744993189,2637791.769117464,Forecast,1746592.7218083914
+2026-03-01,,sales,region,South,1446760.6214614145,460486.7489503125,2433034.4939725166,Forecast,1446760.6214614145
+2026-04-01,,sales,region,South,1633649.89607064,573829.6481270443,2693470.1440142356,Forecast,1633649.89607064
+2026-05-01,,sales,region,South,1857728.5452069216,737105.07061891,2978352.0197949335,Forecast,1857728.5452069216
+2026-06-01,,sales,region,South,2018819.8442511691,845935.9377196799,3191703.7507826583,Forecast,2018819.8442511691
+2026-07-01,,sales,region,South,2032919.2041278856,813952.8324399593,3251885.5758158118,Forecast,2032919.2041278856
+2026-08-01,,sales,region,South,2039520.0899668962,779174.3104884243,3299865.869445368,Forecast,2039520.0899668962
+2026-09-01,,sales,region,South,2563426.161818473,1265416.748552592,3861435.5750843543,Forecast,2563426.161818473
+2026-10-01,,sales,region,South,3037106.0975665036,1704452.6883473692,4369759.506785638,Forecast,3037106.0975665036
+2026-11-01,,sales,region,South,3812536.730908855,2447748.1317224847,5177325.330095225,Forecast,3812536.730908855
+2026-12-01,,sales,region,South,2885009.583206162,1490207.6964867285,4279811.469925595,Forecast,2885009.583206162
+2026-01-01,,sales,region,West,2038275.6290698973,1315719.4964233087,2760831.761716486,Forecast,2038275.6290698973
+2026-02-01,,sales,region,West,1846795.5702820648,987526.6763498917,2706064.464214238,Forecast,1846795.5702820648
+2026-03-01,,sales,region,West,1433682.8281999356,482745.47912430624,2384620.177275565,Forecast,1433682.8281999356
+2026-04-01,,sales,region,West,1507000.6628839024,485151.9805192435,2528849.3452485614,Forecast,1507000.6628839024
+2026-05-01,,sales,region,West,1251610.9827760598,171137.55045906478,2332084.415093055,Forecast,1251610.9827760598
+2026-06-01,,sales,region,West,1565371.6413787121,434510.1799361473,2696233.102821277,Forecast,1565371.6413787121
+2026-07-01,,sales,region,West,1603958.7178137843,428665.8479398466,2779251.587687722,Forecast,1603958.7178137843
+2026-08-01,,sales,region,West,2002926.5122174378,787736.7886932299,3218116.235741646,Forecast,2002926.5122174378
+2026-09-01,,sales,region,West,1504683.201379254,253179.2683148852,2756187.134443623,Forecast,1504683.201379254
+2026-10-01,,sales,region,West,2722626.938353877,1437720.2450710956,4007533.6316366587,Forecast,2722626.938353877
+2026-11-01,,sales,region,West,2830416.1918479945,1514525.6580608697,4146306.7256351192,Forecast,2830416.1918479945
+2026-12-01,,sales,region,West,1948960.4797083861,604131.9836785127,3293788.9757382595,Forecast,1948960.4797083861
+2026-01-01,,sales,channel,Mobile App,1360191.5028727595,843606.0348196824,1876776.9709258366,Forecast,1360191.5028727595
+2026-02-01,,sales,channel,Mobile App,1620561.803333459,1006234.6892177288,2234888.9174491894,Forecast,1620561.803333459
+2026-03-01,,sales,channel,Mobile App,1294476.2265820382,614611.5166084835,1974340.9365555928,Forecast,1294476.2265820382
+2026-04-01,,sales,channel,Mobile App,1385229.3848194466,654667.2097739317,2115791.5598649615,Forecast,1385229.3848194466
+2026-05-01,,sales,channel,Mobile App,1258589.8934828555,486114.4434330929,2031065.3435326181,Forecast,1258589.8934828555
+2026-06-01,,sales,channel,Mobile App,1288821.1333232245,480321.1829834117,2097321.083663037,Forecast,1288821.1333232245
+2026-07-01,,sales,channel,Mobile App,1752837.941165521,912572.1267167055,2593103.7556143366,Forecast,1752837.941165521
+2026-08-01,,sales,channel,Mobile App,1982169.950854897,1113380.2143389073,2850959.687370887,Forecast,1982169.950854897
+2026-09-01,,sales,channel,Mobile App,1667595.2670340799,772842.9899144012,2562347.5441537583,Forecast,1667595.2670340799
+2026-10-01,,sales,channel,Mobile App,2281761.109289297,1363127.8079251903,3200394.4106534035,Forecast,2281761.109289297
+2026-11-01,,sales,channel,Mobile App,3178173.4920868846,2237388.5529110665,4118958.4312627027,Forecast,3178173.4920868846
+2026-12-01,,sales,channel,Mobile App,2114779.3333622105,1153305.4399387585,3076253.2267856626,Forecast,2114779.3333622105
+2026-01-01,,sales,channel,Online,3057666.089536277,2277739.4138366207,3837592.7652359335,Forecast,3057666.089536277
+2026-02-01,,sales,channel,Online,2705422.5695739677,1777928.2176515167,3632916.921496419,Forecast,2705422.5695739677
+2026-03-01,,sales,channel,Online,2677042.397268693,1650601.1673719492,3703483.6271654367,Forecast,2677042.397268693
+2026-04-01,,sales,channel,Online,2638823.134406395,1535840.251975378,3741806.0168374116,Forecast,2638823.134406395
+2026-05-01,,sales,channel,Online,2843686.985603608,1677424.581654209,4009949.3895530077,Forecast,2843686.985603608
+2026-06-01,,sales,channel,Online,2641461.404124821,1420810.1903994693,3862112.617850173,Forecast,2641461.404124821
+2026-07-01,,sales,channel,Online,2818465.8988890275,1549855.4483530964,4087076.3494249587,Forecast,2818465.8988890275
+2026-08-01,,sales,channel,Online,2681235.5353324986,1369560.4438193238,3992910.6268456737,Forecast,2681235.5353324986
+2026-09-01,,sales,channel,Online,3002062.5210171626,1651189.892527063,4352935.149507262,Forecast,3002062.5210171626
+2026-10-01,,sales,channel,Online,4724062.76756604,3337135.218829237,6110990.316302843,Forecast,4724062.76756604
+2026-11-01,,sales,channel,Online,4158889.1883105766,2738517.6998808826,5579260.67674027,Forecast,4158889.1883105766
+2026-12-01,,sales,channel,Online,3368422.687062705,1916815.5787638098,4820029.7953616,Forecast,3368422.687062705
+2026-01-01,,sales,channel,Store,3466197.929112328,2597671.92919388,4334723.929030776,Forecast,3466197.929112328
+2026-02-01,,sales,channel,Store,2091198.2087113878,1058340.9100435167,3124055.507379259,Forecast,2091198.2087113878
+2026-03-01,,sales,channel,Store,2073675.0730944155,930630.5750281673,3216719.571160664,Forecast,2073675.0730944155
+2026-04-01,,sales,channel,Store,3175360.7987116673,1947079.5503533443,4403642.04706999,Forecast,3175360.7987116673
+2026-05-01,,sales,channel,Store,1962742.081587656,663992.7861506627,3261491.377024649,Forecast,1962742.081587656
+2026-06-01,,sales,channel,Store,2121012.9550283756,761696.3051632792,3480329.604893472,Forecast,2121012.9550283756
+2026-07-01,,sales,channel,Store,1766038.6411923044,353314.6064998235,3178762.675884785,Forecast,1766038.6411923044
+2026-08-01,,sales,channel,Store,3324354.060595241,1863673.2608230987,4785034.860367383,Forecast,3324354.060595241
+2026-09-01,,sales,channel,Store,2188998.174598975,684667.0150456603,3693329.3341522897,Forecast,2188998.174598975
+2026-10-01,,sales,channel,Store,3301419.8277998995,1756937.925061456,4845901.730538343,Forecast,3301419.8277998995
+2026-11-01,,sales,channel,Store,4528880.231893579,2947155.1727559483,6110605.291031209,Forecast,4528880.231893579
+2026-12-01,,sales,channel,Store,3749725.6195765836,2133216.5880153487,5366234.651137819,Forecast,3749725.6195765836
+2026-01-01,,profit,Total,All,1096443.0958091225,839730.1287251743,1353156.0628930707,Forecast,1096443.0958091225
+2026-02-01,,profit,Total,All,874425.895363049,569141.0083933584,1179710.7823327396,Forecast,874425.895363049
+2026-03-01,,profit,Total,All,869631.4332561363,531778.1684890233,1207484.6980232492,Forecast,869631.4332561363
+2026-04-01,,profit,Total,All,996459.8086593058,633412.8489721483,1359506.7683464633,Forecast,996459.8086593058
+2026-05-01,,profit,Total,All,872529.2841488858,488653.86169622047,1256404.706601551,Forecast,872529.2841488858
+2026-06-01,,profit,Total,All,993162.6969802977,591385.1906923489,1394940.2032682465,Forecast,993162.6969802977
+2026-07-01,,profit,Total,All,903342.1224397104,485778.82709706505,1320905.4177823558,Forecast,903342.1224397104
+2026-08-01,,profit,Total,All,1084731.3460225489,652993.3184824751,1516469.3735626226,Forecast,1084731.3460225489
+2026-09-01,,profit,Total,All,1069999.80203105,625359.9000798948,1514639.7039822051,Forecast,1069999.80203105
+2026-10-01,,profit,Total,All,1717207.6706469527,1260700.2869915678,2173715.0543023376,Forecast,1717207.6706469527
+2026-11-01,,profit,Total,All,1764107.6252132913,1296592.164443687,2231623.0859828955,Forecast,1764107.6252132913
+2026-12-01,,profit,Total,All,1354357.7764286587,876561.1073029796,1832154.445554338,Forecast,1354357.7764286587
+2026-01-01,,profit,category,Beauty,13049.303391903974,8585.76363438851,17512.843149419437,Forecast,13049.303391903974
+2026-02-01,,profit,category,Beauty,13875.62472828066,8567.55149054575,19183.69796601557,Forecast,13875.62472828066
+2026-03-01,,profit,category,Beauty,16482.7023635087,10608.353682862326,22357.051044155072,Forecast,16482.7023635087
+2026-04-01,,profit,category,Beauty,18075.130444062626,11762.731982792739,24387.528905332514,Forecast,18075.130444062626
+2026-05-01,,profit,category,Beauty,15438.307340998253,8763.758604665041,22112.856077331468,Forecast,15438.307340998253
+2026-06-01,,profit,category,Beauty,17220.35512712593,10234.537880094416,24206.172374157446,Forecast,17220.35512712593
+2026-07-01,,profit,category,Beauty,17572.543850012225,10312.25469823135,24832.8330017931,Forecast,17572.543850012225
+2026-08-01,,profit,category,Beauty,12884.703000797694,5377.953837923316,20391.45216367207,Forecast,12884.703000797694
+2026-09-01,,profit,category,Beauty,15512.628773252143,7781.551131631692,23243.706414872595,Forecast,15512.628773252143
+2026-10-01,,profit,category,Beauty,27941.77804057879,20004.35719389891,35879.198887258666,Forecast,27941.77804057879
+2026-11-01,,profit,category,Beauty,28223.056575179715,20094.235230070604,36351.877920288825,Forecast,28223.056575179715
+2026-12-01,,profit,category,Beauty,20599.11773669894,12291.534162420343,28906.701310977536,Forecast,20599.11773669894
+2026-01-01,,profit,category,Books & Stationery,13070.720259455664,8384.967977618631,17756.472541292696,Forecast,13070.720259455664
+2026-02-01,,profit,category,Books & Stationery,13050.732768747815,7478.40281604698,18623.062721448652,Forecast,13050.732768747815
+2026-03-01,,profit,category,Books & Stationery,8600.007369259276,2433.2105600007135,14766.80417851784,Forecast,8600.007369259276
+2026-04-01,,profit,category,Books & Stationery,11799.119863553859,5172.465436659248,18425.77429044847,Forecast,11799.119863553859
+2026-05-01,,profit,category,Books & Stationery,11360.984185070258,4354.150221320697,18367.818148819817,Forecast,11360.984185070258
+2026-06-01,,profit,category,Books & Stationery,12514.790723437267,5181.192081090906,19848.389365783627,Forecast,12514.790723437267
+2026-07-01,,profit,category,Books & Stationery,14202.084365482217,6580.34952992418,21823.819201040253,Forecast,14202.084365482217
+2026-08-01,,profit,category,Books & Stationery,10097.04180169958,2216.577208572231,17977.50639482693,Forecast,10097.04180169958
+2026-09-01,,profit,category,Books & Stationery,12867.319494860438,4751.358471036895,20983.28051868398,Forecast,12867.319494860438
+2026-10-01,,profit,category,Books & Stationery,18463.112959185513,10130.536155851818,26795.689762519207,Forecast,18463.112959185513
+2026-11-01,,profit,category,Books & Stationery,22908.44696821257,14374.940998571026,31441.952937854116,Forecast,22908.44696821257
+2026-12-01,,profit,category,Books & Stationery,14983.850225972457,6262.6825419198685,23705.017910025046,Forecast,14983.850225972457
+2026-01-01,,profit,category,Clothing,69444.00815695991,53865.851386280316,85022.1649276395,Forecast,69444.00815695991
+2026-02-01,,profit,category,Clothing,64677.03799467856,46151.383124358574,83202.69286499855,Forecast,64677.03799467856
+2026-03-01,,profit,category,Clothing,78423.29293051286,57921.28563492153,98925.3002261042,Forecast,78423.29293051286
+2026-04-01,,profit,category,Clothing,72708.31949047079,50677.47890860145,94739.16007234014,Forecast,72708.31949047079
+2026-05-01,,profit,category,Clothing,61527.25799466854,38232.4802539597,84822.03573537737,Forecast,61527.25799466854
+2026-06-01,,profit,category,Clothing,55286.90083516416,30905.767887409245,79668.03378291908,Forecast,55286.90083516416
+2026-07-01,,profit,category,Clothing,62690.62259264344,37351.55791500234,88029.68727028454,Forecast,62690.62259264344
+2026-08-01,,profit,category,Clothing,82850.0155773566,56650.783207906876,109049.24794680631,Forecast,82850.0155773566
+2026-09-01,,profit,category,Clothing,78386.2385482292,51404.07953313903,105368.39756331936,Forecast,78386.2385482292
+2026-10-01,,profit,category,Clothing,118907.06218057044,91204.74674891248,146609.37761222842,Forecast,118907.06218057044
+2026-11-01,,profit,category,Clothing,116026.66159831813,87656.34114542193,144396.98205121432,Forecast,116026.66159831813
+2026-12-01,,profit,category,Clothing,118527.57009742215,89533.35332412474,147521.78687071957,Forecast,118527.57009742215
+2026-01-01,,profit,category,Electronics,956805.8408194733,711303.1339361286,1202308.547702818,Forecast,956805.8408194733
+2026-02-01,,profit,category,Electronics,759138.4010671423,467184.8352890412,1051091.9668452432,Forecast,759138.4010671423
+2026-03-01,,profit,category,Electronics,711747.627047769,388647.89440910605,1034847.3596864319,Forecast,711747.627047769
+2026-04-01,,profit,category,Electronics,863762.587145101,516569.3294713683,1210955.8448188337,Forecast,863762.587145101
+2026-05-01,,profit,category,Electronics,770810.3371818746,403698.1636573544,1137922.5107063947,Forecast,770810.3371818746
+2026-06-01,,profit,category,Electronics,894776.2184713024,510543.71756192745,1279008.7193806774,Forecast,894776.2184713024
+2026-07-01,,profit,category,Electronics,785562.3655615901,386233.41671177984,1184891.3144114004,Forecast,785562.3655615901
+2026-08-01,,profit,category,Electronics,969570.3309837566,556685.6386771805,1382455.0232903326,Forecast,969570.3309837566
+2026-09-01,,profit,category,Electronics,955184.3968332197,529961.235115577,1380407.5585508624,Forecast,955184.3968332197
+2026-10-01,,profit,category,Electronics,1564652.527019066,1128080.1182595931,2001224.935778539,Forecast,1564652.527019066
+2026-11-01,,profit,category,Electronics,1614558.4835298148,1167458.7034426685,2061658.263616961,Forecast,1614558.4835298148
+2026-12-01,,profit,category,Electronics,1186587.751068479,729655.7271717608,1643519.774965197,Forecast,1186587.751068479
+2026-01-01,,profit,category,Home & Kitchen,52668.05540846196,39569.77472677504,65766.33609014888,Forecast,52668.05540846196
+2026-02-01,,profit,category,Home & Kitchen,40747.63258851392,25171.064007549143,56324.20116947871,Forecast,40747.63258851392
+2026-03-01,,profit,category,Home & Kitchen,74104.41803644963,56866.11121692381,91342.72485597545,Forecast,74104.41803644963
+2026-04-01,,profit,category,Home & Kitchen,59891.17855714838,41367.412373337225,78414.94474095953,Forecast,59891.17855714838
+2026-05-01,,profit,category,Home & Kitchen,53995.460927635606,34408.96287418161,73581.9589810896,Forecast,53995.460927635606
+2026-06-01,,profit,category,Home & Kitchen,63356.34361688909,42856.42649650906,83856.26073726913,Forecast,63356.34361688909
+2026-07-01,,profit,category,Home & Kitchen,73550.1251792773,52244.768823906445,94855.48153464815,Forecast,73550.1251792773
+2026-08-01,,profit,category,Home & Kitchen,58879.84724314413,36851.2527007091,80908.44178557917,Forecast,58879.84724314413
+2026-09-01,,profit,category,Home & Kitchen,59051.804752437754,36364.917119958096,81738.6923849174,Forecast,59051.804752437754
+2026-10-01,,profit,category,Home & Kitchen,105193.128119769,81900.72527661455,128485.53096292344,Forecast,105193.128119769
+2026-11-01,,profit,category,Home & Kitchen,104317.39482698073,80463.32622363682,128171.46343032464,Forecast,104317.39482698073
+2026-12-01,,profit,category,Home & Kitchen,80329.6694585841,55951.02216206208,104708.31675510612,Forecast,80329.6694585841
+2026-01-01,,profit,region,East,134709.44990768493,42812.629938477854,226606.269876892,Forecast,134709.44990768493
+2026-02-01,,profit,region,East,133609.704506433,24325.352352927803,242894.0566599382,Forecast,133609.704506433
+2026-03-01,,profit,region,East,145630.7203252293,24687.70369078222,266573.7369596764,Forecast,145630.7203252293
+2026-04-01,,profit,region,East,127412.5591180264,0.0,257374.28825743773,Forecast,127412.5591180264
+2026-05-01,,profit,region,East,121779.45626982828,0.0,259197.254008888,Forecast,121779.45626982828
+2026-06-01,,profit,region,East,127788.51694275,0.0,271614.81283432693,Forecast,127788.51694275
+2026-07-01,,profit,region,East,150264.7112244709,787.4977679976146,299741.9246809442,Forecast,150264.7112244709
+2026-08-01,,profit,region,East,77418.60615121215,0.0,231970.01912185657,Forecast,77418.60615121215
+2026-09-01,,profit,region,East,178659.4800504379,19489.518809761066,337829.4412911148,Forecast,178659.4800504379
+2026-10-01,,profit,region,East,240251.22314279643,76833.00034350177,403669.44594209106,Forecast,240251.22314279643
+2026-11-01,,profit,region,East,248427.2621523878,81068.42313777836,415786.1011669972,Forecast,248427.2621523878
+2026-12-01,,profit,region,East,180635.9810807341,9596.726681984204,351675.235479484,Forecast,180635.9810807341
+2026-01-01,,profit,region,North,266155.8779853076,153067.46926767495,379244.28670294024,Forecast,266155.8779853076
+2026-02-01,,profit,region,North,179219.49927360995,44733.959002265474,313705.03954495443,Forecast,179219.49927360995
+2026-03-01,,profit,region,North,277092.2232384357,128259.50735900927,425924.93911786214,Forecast,277092.2232384357
+2026-04-01,,profit,region,North,301988.00381130015,142056.84245563232,461919.165166968,Forecast,301988.00381130015
+2026-05-01,,profit,region,North,222774.94430525834,53668.3301590991,391881.5584514176,Forecast,222774.94430525834
+2026-06-01,,profit,region,North,214088.0649678218,37095.140298829414,391080.98963681416,Forecast,214088.0649678218
+2026-07-01,,profit,region,North,205392.79614550527,21445.841125704465,389339.7511653061,Forecast,205392.79614550527
+2026-08-01,,profit,region,North,306149.61772577197,115958.34273096354,496340.8927205804,Forecast,306149.61772577197
+2026-09-01,,profit,region,North,251800.48692266797,55925.617276613106,447675.35656872287,Forecast,251800.48692266797
+2026-10-01,,profit,region,North,503527.16515674023,302424.3764201079,704629.9538933726,Forecast,503527.16515674023
+2026-11-01,,profit,region,North,459309.1802839299,253357.06142568757,665261.2991421723,Forecast,459309.1802839299
+2026-12-01,,profit,region,North,407693.4519525444,197212.20663103805,618174.6972740507,Forecast,407693.4519525444
+2026-01-01,,profit,region,South,280763.5827702323,172016.32943791145,389510.8361025531,Forecast,280763.5827702323
+2026-02-01,,profit,region,South,221630.30078555856,92307.29338575926,350953.30818535783,Forecast,221630.30078555856
+2026-03-01,,profit,region,South,212965.44478211374,69846.01069148496,356084.8788727425,Forecast,212965.44478211374
+2026-04-01,,profit,region,South,173307.39048275634,19515.549949365464,327099.2310161472,Forecast,173307.39048275634
+2026-05-01,,profit,region,South,273457.15809145226,110842.085359811,436072.23082309356,Forecast,273457.15809145226
+2026-06-01,,profit,region,South,332290.60818665486,162091.9588709161,502489.2575023936,Forecast,332290.60818665486
+2026-07-01,,profit,region,South,276203.70403106237,99317.97061169788,453089.43745042686,Forecast,276203.70403106237
+2026-08-01,,profit,region,South,295256.5617901083,112366.21079843596,478146.9127817806,Forecast,295256.5617901083
+2026-09-01,,profit,region,South,362079.3788067376,173723.61085159404,550435.1467618812,Forecast,362079.3788067376
+2026-10-01,,profit,region,South,445827.3581803727,252444.3566812199,639210.3596795255,Forecast,445827.3581803727
+2026-11-01,,profit,region,South,622743.5867145179,424697.4076429978,820789.765786038,Forecast,622743.5867145179
+2026-12-01,,profit,region,South,363471.70053349365,161070.25580336415,565873.1452636232,Forecast,363471.70053349365
+2026-01-01,,profit,region,West,321068.00410400593,190283.2884049979,451852.71980301396,Forecast,321068.00410400593
+2026-02-01,,profit,region,West,276752.4317048616,121222.31726199319,432282.54614772997,Forecast,276752.4317048616
+2026-03-01,,profit,region,West,192169.2050430122,20046.839420167875,364291.5706658565,Forecast,192169.2050430122
+2026-04-01,,profit,region,West,242164.15565987243,57206.636967225844,427121.674352519,Forecast,242164.15565987243
+2026-05-01,,profit,region,West,192592.53329719932,0.0,388161.2985200748,Forecast,192592.53329719932
+2026-06-01,,profit,region,West,209066.4138833322,4377.272033545974,413755.55573311844,Forecast,209066.4138833322
+2026-07-01,,profit,region,West,245704.92255077342,32973.56936645854,458436.2757350883,Forecast,245704.92255077342
+2026-08-01,,profit,region,West,354379.74600627855,134426.94880373444,574332.5432088226,Forecast,354379.74600627855
+2026-09-01,,profit,region,West,243156.45092563875,16630.67848150592,469682.2233697716,Forecast,243156.45092563875
+2026-10-01,,profit,region,West,353354.5506618436,120782.78358650341,585926.3177371838,Forecast,353354.5506618436
+2026-11-01,,profit,region,West,404583.21248099627,166403.28212458134,642763.1428374113,Forecast,404583.21248099627
+2026-12-01,,profit,region,West,292965.902932061,49548.11908049401,536383.686783628,Forecast,292965.902932061
+2026-01-01,,profit,channel,Mobile App,169968.5419597096,88883.46637737083,251053.6175420484,Forecast,169968.5419597096
+2026-02-01,,profit,channel,Mobile App,241380.3787554051,144953.42995235443,337807.32755845576,Forecast,241380.3787554051
+2026-03-01,,profit,channel,Mobile App,193599.9384510532,86885.97763884846,300313.8992632579,Forecast,193599.9384510532
+2026-04-01,,profit,channel,Mobile App,199091.09695729552,84419.48336270453,313762.7105518865,Forecast,199091.09695729552
+2026-05-01,,profit,channel,Mobile App,178979.38431376484,57728.91536648401,300229.85326104565,Forecast,178979.38431376484
+2026-06-01,,profit,channel,Mobile App,178637.30734089317,51732.30587289772,305542.3088088886,Forecast,178637.30734089317
+2026-07-01,,profit,channel,Mobile App,208918.61648708576,77027.53304136006,340809.69993281143,Forecast,208918.61648708576
+2026-08-01,,profit,channel,Mobile App,302696.48714760784,166328.18837207748,439064.7859231382,Forecast,302696.48714760784
+2026-09-01,,profit,channel,Mobile App,221719.87268358958,81276.40203941625,362163.3433277629,Forecast,221719.87268358958
+2026-10-01,,profit,channel,Mobile App,367664.389110768,223472.46874124513,511856.30948029086,Forecast,367664.389110768
+2026-11-01,,profit,channel,Mobile App,469652.72222522844,321983.8027194259,617321.641731031,Forecast,469652.72222522844
+2026-12-01,,profit,channel,Mobile App,287832.85334552627,136916.52267035533,438749.1840206972,Forecast,287832.85334552627
+2026-01-01,,profit,channel,Online,498402.13217458,359348.6773295748,637455.5870195852,Forecast,498402.13217458
+2026-02-01,,profit,channel,Online,367559.2789036854,202195.92103629562,532922.6367710752,Forecast,367559.2789036854
+2026-03-01,,profit,channel,Online,390435.4723219532,207430.83398917902,573440.1106547274,Forecast,390435.4723219532
+2026-04-01,,profit,channel,Online,413565.1301451639,216913.84840852278,610216.411881805,Forecast,413565.1301451639
+2026-05-01,,profit,channel,Online,419532.1138164557,211598.69958937715,627465.5280435343,Forecast,419532.1138164557
+2026-06-01,,profit,channel,Online,432408.7726159746,214778.3546321398,650039.1905998094,Forecast,432408.7726159746
+2026-07-01,,profit,channel,Online,422162.9317885411,195981.84131455419,648344.022262528,Forecast,422162.9317885411
+2026-08-01,,profit,channel,Online,399547.28785822226,165688.18444260396,633406.3912738406,Forecast,399547.28785822226
+2026-09-01,,profit,channel,Online,477636.54735150887,236788.8985919752,718484.1961110425,Forecast,477636.54735150887
+2026-10-01,,profit,channel,Online,709317.9058463974,462042.0102007475,956593.8014920473,Forecast,709317.9058463974
+2026-11-01,,profit,channel,Online,670739.0051534141,417500.37544208736,923977.6348647408,Forecast,670739.0051534141
+2026-12-01,,profit,channel,Online,517063.70658546744,258256.065078075,775871.3480928598,Forecast,517063.70658546744
+2026-01-01,,profit,channel,Store,555097.6658004583,411091.9214405601,699103.4101603564,Forecast,555097.6658004583
+2026-02-01,,profit,channel,Store,294162.6100952871,122909.95430123317,465415.265889341,Forecast,294162.6100952871
+2026-03-01,,profit,channel,Store,314356.272856598,124834.05498865605,503878.49072453997,Forecast,314356.272856598
+2026-04-01,,profit,channel,Store,455529.25372474047,251874.37699133958,659184.1304581413,Forecast,455529.25372474047
+2026-05-01,,profit,channel,Store,222696.47140654307,7357.657089114655,438035.2857239715,Forecast,222696.47140654307
+2026-06-01,,profit,channel,Store,295211.58851985086,69830.41858019843,520592.7584595033,Forecast,295211.58851985086
+2026-07-01,,profit,channel,Store,307449.7587178606,73213.39019220707,541686.1272435142,Forecast,307449.7587178606
+2026-08-01,,profit,channel,Store,455144.45887635235,212956.6304599899,697332.2872927148,Forecast,455144.45887635235
+2026-09-01,,profit,channel,Store,286805.84044408955,37380.57463097057,536231.1062572085,Forecast,286805.84044408955
+2026-10-01,,profit,channel,Store,491100.61757069424,235018.16744815852,747183.06769323,Forecast,491100.61757069424
+2026-11-01,,profit,channel,Store,546892.7114991783,284635.1687944049,809150.2542039517,Forecast,546892.7114991783
+2026-12-01,,profit,channel,Store,596082.3732849729,328057.4824051008,864107.264164845,Forecast,596082.3732849729

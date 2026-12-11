@@ -1,0 +1,5 @@
+{"name":"Sales Intelligence","dataColors":["#2563EB","#0EA5A4","#F59E0B","#8B5CF6","#EF4444","#64748B"],
+"background":"#FFFFFF","foreground":"#0F172A","tableAccent":"#2563EB","good":"#16A34A","bad":"#DC2626","neutral":"#64748B",
+"textClasses":{"title":{"fontFace":"Segoe UI Semibold","fontSize":14,"color":"#0F172A"},"label":{"fontFace":"Segoe UI","fontSize":10,"color":"#475569"},"callout":{"fontFace":"Segoe UI Semibold","fontSize":28,"color":"#0F172A"}},
+"visualStyles":{"*":{"*":{"background":[{"color":{"solid":{"color":"#FFFFFF"}},"transparency":0}],"border":[{"show":true,"color":{"solid":{"color":"#E2E8F0"}},"radius":8}]}},
+"page":{"*":{"background":[{"color":{"solid":{"color":"#F1F5F9"}},"transparency":0}]}}}}

@@ -1,0 +1,62 @@
+// ===== Create a table named "_Measures" (Enter Data, one blank column) and add these =====
+// ---- Core ----
+Revenue = SUM(fact_sales[sales])
+Profit = SUM(fact_sales[profit])
+Profit Margin % = DIVIDE([Profit], [Revenue])
+Orders = DISTINCTCOUNT(fact_sales[order_id])
+Units Sold = SUM(fact_sales[quantity])
+Customers = DISTINCTCOUNT(fact_sales[customer_id])
+AOV = DIVIDE([Revenue], [Orders])
+Avg Discount % = DIVIDE(SUM(fact_sales[discount_amount]), SUM(fact_sales[gross_sales]))
+Avg Rating = AVERAGE(fact_sales[rating])
+Loss Orders = CALCULATE([Orders], fact_sales[profit] < 0)
+Loss Order % = DIVIDE([Loss Orders], [Orders])
+Returning Customer Rev % = DIVIDE(CALCULATE([Revenue], fact_sales[is_returning_customer] = 1), [Revenue])
+
+// ---- Time intelligence (mark dim_date[date] as Date table) ----
+Revenue LY = CALCULATE([Revenue], SAMEPERIODLASTYEAR(dim_date[date]))
+Revenue YoY % = DIVIDE([Revenue] - [Revenue LY], [Revenue LY])
+Revenue YTD = TOTALYTD([Revenue], dim_date[date])
+Revenue MoM % =
+VAR prev = CALCULATE([Revenue], DATEADD(dim_date[date], -1, MONTH))
+RETURN DIVIDE([Revenue] - prev, prev)
+Revenue R3M = CALCULATE([Revenue], DATESINPERIOD(dim_date[date], MAX(dim_date[date]), -3, MONTH))
+Profit YoY % =
+VAR ly = CALCULATE([Profit], SAMEPERIODLASTYEAR(dim_date[date]))
+RETURN DIVIDE([Profit] - ly, ly)
+
+// ---- Forecast (uses only the "Total" rows of forecast_monthly) ----
+Actual Revenue =
+CALCULATE(SUM(forecast_monthly[actual]), forecast_monthly[metric]="sales", forecast_monthly[type]="Actual", forecast_monthly[dimension]="Total")
+Forecast Revenue =
+CALCULATE(SUM(forecast_monthly[forecast]), forecast_monthly[metric]="sales", forecast_monthly[type]="Forecast", forecast_monthly[dimension]="Total")
+Forecast Lower 80 =
+CALCULATE(SUM(forecast_monthly[lower_80]), forecast_monthly[metric]="sales", forecast_monthly[type]="Forecast", forecast_monthly[dimension]="Total")
+Forecast Upper 80 =
+CALCULATE(SUM(forecast_monthly[upper_80]), forecast_monthly[metric]="sales", forecast_monthly[type]="Forecast", forecast_monthly[dimension]="Total")
+Forecast Profit =
+CALCULATE(SUM(forecast_monthly[forecast]), forecast_monthly[metric]="profit", forecast_monthly[type]="Forecast", forecast_monthly[dimension]="Total")
+Forecast FY Revenue =
+CALCULATE([Forecast Revenue], forecast_monthly[month_start] >= DATE(2026,1,1), forecast_monthly[month_start] <= DATE(2026,12,31))
+Last Actual FY Revenue =
+CALCULATE([Actual Revenue], forecast_monthly[month_start] >= DATE(2025,1,1), forecast_monthly[month_start] <= DATE(2025,12,31))
+Forecast Growth % = DIVIDE([Forecast FY Revenue] - [Last Actual FY Revenue], [Last Actual FY Revenue])
+
+// ---- Forecast by segment (put dimension = category/region/channel in the visual's filter, member in Legend) ----
+Forecast Revenue Segment =
+CALCULATE(SUM(forecast_monthly[forecast]), forecast_monthly[metric]="sales", forecast_monthly[type]="Forecast")
+Actual Revenue Segment =
+CALCULATE(SUM(forecast_monthly[actual]), forecast_monthly[metric]="sales", forecast_monthly[type]="Actual")
+
+// ---- Target tracking (create a What-If parameter "Growth Target %" 0%-40%, step 1%, default 15%) ----
+Target FY Revenue = [Last Actual FY Revenue] * (1 + 'Growth Target %'[Growth Target % Value])
+Gap to Target = [Forecast FY Revenue] - [Target FY Revenue]
+Target Status = IF([Gap to Target] >= 0, "On track", "Below target")
+
+// ---- Mix / ranking ----
+Revenue Share % = DIVIDE([Revenue], CALCULATE([Revenue], ALL(fact_sales[category])))
+Category Rank = RANKX(ALL(fact_sales[category]), [Revenue])
+Festive Uplift % =
+VAR fest = CALCULATE(AVERAGEX(VALUES(dim_date[year_month]), [Revenue]), dim_date[is_festive_season]=1)
+VAR non  = CALCULATE(AVERAGEX(VALUES(dim_date[year_month]), [Revenue]), dim_date[is_festive_season]=0)
+RETURN DIVIDE(fest - non, non)
