@@ -2,6 +2,10 @@
 
 A 3-page interactive Power BI dashboard built on **20,000 orders (₹222M revenue, 2023-2025)**. It tracks sales KPIs, forecasts 2026 revenue against a growth target, and uncovers seasonality, product and profitability insights.
 
+## Data source
+
+The data is the **India Retail Sales Dataset 2023-2025** on Kaggle by Abiram Bharathi S.A: a *synthetic but realistic* dataset of 20,000 retail orders across 17 Indian cities, 4 regions and 3 channels (January 2023 to December 2025). It is licensed **CC0 (Public Domain)**. This is a practice dataset, so the findings below show the analysis method and not the results of a real business.
+
 ## Dashboard preview
 
 ### 1. Overview
@@ -19,7 +23,7 @@ Seasonality heatmap, discount vs profit margin by product, top 10 cities, catego
 
 ![Insights](images/03-insights.jpg)
 
-## Key findings
+## Key findings (on this dataset)
 
 - **Electronics drives 84% of revenue** (₹187M of ₹222M), a concentration risk.
 - **Oct-Nov generate about 25% of yearly revenue**, 71.6% above an average month.
